@@ -1,5 +1,12 @@
 # my-nvim-config
 
+> [!NOTE]
+> **🇭🇺 Fontos megjegyzés / Important Note:**  
+> Ez a Neovim konfiguráció személyes biztonsági mentésként került feltöltésre a saját mindennapi munkafolyamatomhoz, ezért a menük, billentyűkombinációk és leírások jelentős része **magyar nyelvű**.  
+> Ha magyar vagy és tetszik, használd egészséggel! Aki pedig nem érti a menüket vagy a konfigot: *sorry*, ez elsősorban saját használatra készült személyes mentésként!
+> 
+> *(For international visitors: This is a personal backup tailored to my specific workflow, using Hungarian language for custom menus and annotations.)*
+
 Complete, reproducible Neovim configuration and Arch Linux development environment setup.
 
 ## Features
