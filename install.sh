@@ -24,7 +24,7 @@ echo -e "${BLUE}======================================================${NC}"
 if command -v pacman >/dev/null 2>&1; then
     echo -e "\n${YELLOW}[1/5] Installing core dependencies via pacman...${NC}"
     if [ -f "$SCRIPT_DIR/dependencies/arch-packages.txt" ]; then
-        sudo pacman -S --needed --noconfirm - < "$SCRIPT_DIR/dependencies/arch-packages.txt"
+        grep -vE '^\s*#|^\s*$' "$SCRIPT_DIR/dependencies/arch-packages.txt" | sudo pacman -S --needed --noconfirm -
     fi
 else
     echo -e "\n${RED}[!] pacman not found. Please install dependencies listed in dependencies/arch-packages.txt manually.${NC}"

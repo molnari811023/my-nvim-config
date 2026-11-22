@@ -1,11 +1,29 @@
+# Core Neovim & Build Tools
 neovim
 base-devel
+cmake
 git
 curl
 wget
+unzip
+tar
+gzip
+
+# Fast File Search & Navigation
 ripgrep
 fd
 fzf
+
+# System Integration & Clipboard
+wl-clipboard
+xclip
+imagemagick
+
+# Treesitter
+tree-sitter
+tree-sitter-cli
+
+# Runtimes & Languages (for Providers, LSPs & Mason)
 nodejs
 npm
 python
@@ -13,11 +31,10 @@ python-pip
 python-pynvim
 ruby
 perl
-cpanminus
-cmake
-unzip
-tar
-gzip
-wl-clipboard
-xclip
+luarocks
+lua
+rust
+go
+
+# Fonts (Icons & Glyph rendering)
 ttf-jetbrains-mono-nerd
