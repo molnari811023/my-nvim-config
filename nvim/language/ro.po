@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: ro\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Comută plierea"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "Info LSP / Previzualizare"
+
+msgid "Toggle All Folds"
+msgstr "Comută toate plierile"
+
+msgid "Previous Buffer"
+msgstr "Buffer anterior"
+
+msgid "Next Buffer"
+msgstr "Buffer următor"
+
+msgid "Close Buffer"
+msgstr "Închide buffer"
+
+msgid "Remove Empty Lines"
+msgstr "Șterge liniile goale"
+
+msgid "Save"
+msgstr "Salvează"
+
+msgid "Quit"
+msgstr "Ieșire"
+
+msgid "Quit Without Saving"
+msgstr "Ieșire fără salvare"
+
+msgid "Dashboard"
+msgstr "Tablou de bord"
+
+msgid "Undo Tree"
+msgstr "Arbore anulări"
+
+msgid "Reload File"
+msgstr "Reîncarcă fișierul"
+
+msgid "Music"
+msgstr "Muzică"
+
+msgid "Music Play/Pause"
+msgstr "Redare/Pauză"
+
+msgid "Next Track"
+msgstr "Piesa următoare"
+
+msgid "Previous Track"
+msgstr "Piesa anterioară"
+
+msgid "Toggle Shuffle"
+msgstr "Aleatoriu"
+
+msgid "Current Track"
+msgstr "Piesa curentă"
+
+msgid "Debugger Continue"
+msgstr "Continuă depanarea"
+
+msgid "Toggle Breakpoint"
+msgstr "Comută breakpoint"
+
+msgid "Debugger Step Over"
+msgstr "Pas peste"
+
+msgid "Debugger Step Into"
+msgstr "Pas înăuntru"
+
+msgid "Debugger Step Out"
+msgstr "Pas afară"
+
+msgid "Toggle Debugger UI"
+msgstr "Interfață depanare"
+
+msgid "Toggle Debugger REPL"
+msgstr "REPL depanare"
+
+msgid "Terminate Debugger"
+msgstr "Oprește depanarea"
+
+msgid "Yank to History"
+msgstr "Copiază în istoric"
+
+msgid "Paste After"
+msgstr "Lipește după"
+
+msgid "Paste Before"
+msgstr "Lipește înainte"
+
+msgid "GPut After"
+msgstr "Lipește după cursor"
+
+msgid "GPut Before"
+msgstr "Lipește înainte de cursor"
+
+msgid "Previous Yank Entry"
+msgstr "Intrare anterioară"
+
+msgid "Next Yank Entry"
+msgstr "Intrare următoare"
+
+msgid "Yank History"
+msgstr "Istoric Yank"
+
+msgid "Run Lint"
+msgstr "Rulează Lint"
+
+msgid "Next Git Hunk"
+msgstr "Modificare Git următoare"
+
+msgid "Previous Git Hunk"
+msgstr "Modificare Git anterioară"
+
+msgid "Stage Git Hunk"
+msgstr "Pregătește hunk Git"
+
+msgid "Reset Git Hunk"
+msgstr "Resetează hunk Git"
+
+msgid "Preview Git Hunk"
+msgstr "Previzualizare hunk Git"
+
+msgid "Git Blame Line"
+msgstr "Autor linie Git"
+
+msgid "Git Diff View"
+msgstr "Vizualizare Git Diff"
+
+msgid "Close Git Diff View"
+msgstr "Închide Git Diff"
+
+msgid "Git File History"
+msgstr "Istoric fișier Git"
+
+msgid "Git Project History"
+msgstr "Istoric proiect Git"
+
+msgid "Antigravity Toggle"
+msgstr "Comută Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Chat Antigravity"
+
+msgid "Send Selection to Antigravity"
+msgstr "Trimite selecția la Antigravity"
+
+msgid "Close Antigravity"
+msgstr "Închide Antigravity"
+
+msgid "Notification History"
+msgstr "Istoric notificări"
+
+msgid "Zen Mode"
+msgstr "Mod Zen"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Indent Guides"
+msgstr "Ghidaje indentare"
+
+msgid "Word Highlight"
+msgstr "Evidențiere cuvinte"
+
+msgid "Diagnostics"
+msgstr "Diagnosticare"
+
+msgid "Inlay Hints"
+msgstr "Indicii inline"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Derulare lină"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Schimbă tema (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Diagnosticare buffer"
+
+msgid "Format Code"
+msgstr "Formatează codul"
+
+msgid "Open URL"
+msgstr "Deschide URL"
+
+msgid "OKLCH Color Picker"
+msgstr "Selector OKLCH"
+
+msgid "Color Shade"
+msgstr "Nuanță culoare"
+
+msgid "Symbol Outline"
+msgstr "Structură simboluri"
+
+msgid "Mouse: ON"
+msgstr "Mouse: PORNIT"
+
+msgid "Mouse: OFF"
+msgstr "Mouse: OPRIT"
+
+msgid "Toggle Mouse"
+msgstr "Comută mouse"
+
+msgid "Toggle Comment"
+msgstr "Comută comentariu"
+
+msgid "Line Numbers: ON"
+msgstr "Numere linii: PORNIT"
+
+msgid "Line Numbers: OFF"
+msgstr "Numere linii: OPRIT"
+
+msgid "Toggle Line Numbers"
+msgstr "Numere linii"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Depanator"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Comutatoare"
+
+msgid "Find Files"
+msgstr "Caută fișiere"
+
+msgid "New File"
+msgstr "Fișier nou"
+
+msgid "Live Grep"
+msgstr "Caută text"
+
+msgid "Recent Files"
+msgstr "Fișiere recente"
+
+msgid "File Explorer"
+msgstr "Explorator"
+
+msgid "Configuration"
+msgstr "Configurație"
+
+msgid "Reload Config"
+msgstr "Reîncarcă config"
+
+msgid "Restore Session"
+msgstr "Restaurează sesiunea"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Comută asistentul AI Antigravity (agy)"

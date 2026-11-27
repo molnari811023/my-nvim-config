@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: fi\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Vaihda laskostus"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP-tiedot / Laskoksen esikatselu"
+
+msgid "Toggle All Folds"
+msgstr "Vaihda kaikki laskokset"
+
+msgid "Previous Buffer"
+msgstr "Edellinen puskuri"
+
+msgid "Next Buffer"
+msgstr "Seuraava puskuri"
+
+msgid "Close Buffer"
+msgstr "Sulje puskuri"
+
+msgid "Remove Empty Lines"
+msgstr "Poista tyhjät rivit"
+
+msgid "Save"
+msgstr "Tallenna"
+
+msgid "Quit"
+msgstr "Lopeta"
+
+msgid "Quit Without Saving"
+msgstr "Lopeta tallentamatta"
+
+msgid "Dashboard"
+msgstr "Kojelauta"
+
+msgid "Undo Tree"
+msgstr "Kumoa-puu"
+
+msgid "Reload File"
+msgstr "Lataa tiedosto uudelleen"
+
+msgid "Music"
+msgstr "Musiikki"
+
+msgid "Music Play/Pause"
+msgstr "Toista/Tauko"
+
+msgid "Next Track"
+msgstr "Seuraava kappale"
+
+msgid "Previous Track"
+msgstr "Edellinen kappale"
+
+msgid "Toggle Shuffle"
+msgstr "Satunnaistoisto"
+
+msgid "Current Track"
+msgstr "Nykyinen kappale"
+
+msgid "Debugger Continue"
+msgstr "Jatka virheenkorjausta"
+
+msgid "Toggle Breakpoint"
+msgstr "Vaihda keskeytyskohta"
+
+msgid "Debugger Step Over"
+msgstr "Askel yli"
+
+msgid "Debugger Step Into"
+msgstr "Askel sisään"
+
+msgid "Debugger Step Out"
+msgstr "Askel ulos"
+
+msgid "Toggle Debugger UI"
+msgstr "Vaihda virheenkorjaimen UI"
+
+msgid "Toggle Debugger REPL"
+msgstr "Vaihda REPL"
+
+msgid "Terminate Debugger"
+msgstr "Lopeta virheenkorjaus"
+
+msgid "Yank to History"
+msgstr "Kopioi historiaan"
+
+msgid "Paste After"
+msgstr "Liitä jälkeen"
+
+msgid "Paste Before"
+msgstr "Liitä ennen"
+
+msgid "GPut After"
+msgstr "Liitä kohdistimen jälkeen"
+
+msgid "GPut Before"
+msgstr "Liitä ennen kohdistinta"
+
+msgid "Previous Yank Entry"
+msgstr "Edellinen merkintä"
+
+msgid "Next Yank Entry"
+msgstr "Seuraava merkintä"
+
+msgid "Yank History"
+msgstr "Yank-historia"
+
+msgid "Run Lint"
+msgstr "Suorita Lint"
+
+msgid "Next Git Hunk"
+msgstr "Seuraava Git-muutos"
+
+msgid "Previous Git Hunk"
+msgstr "Edellinen Git-muutos"
+
+msgid "Stage Git Hunk"
+msgstr "Lisää Git-hunk"
+
+msgid "Reset Git Hunk"
+msgstr "Kumoa Git-hunk"
+
+msgid "Preview Git Hunk"
+msgstr "Esikatsele Git-hunk"
+
+msgid "Git Blame Line"
+msgstr "Git-rivin tekijä"
+
+msgid "Git Diff View"
+msgstr "Git Diff -näkymä"
+
+msgid "Close Git Diff View"
+msgstr "Sulje Git Diff"
+
+msgid "Git File History"
+msgstr "Git-tiedostohistoria"
+
+msgid "Git Project History"
+msgstr "Git-projektihistoria"
+
+msgid "Antigravity Toggle"
+msgstr "Vaihda Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity-keskustelu"
+
+msgid "Send Selection to Antigravity"
+msgstr "Lähetä valinta Antigravitylle"
+
+msgid "Close Antigravity"
+msgstr "Sulje Antigravity"
+
+msgid "Notification History"
+msgstr "Ilmoitushistoria"
+
+msgid "Zen Mode"
+msgstr "Zen-tila"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Indent Guides"
+msgstr "Sisennysviivat"
+
+msgid "Word Highlight"
+msgstr "Sanan korostus"
+
+msgid "Diagnostics"
+msgstr "Diagnostiikka"
+
+msgid "Inlay Hints"
+msgstr "Sisäiset vihjeet"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Pehmeä vieritys"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Vaihda teema (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Puskurin diagnostiikka"
+
+msgid "Format Code"
+msgstr "Muotoile koodi"
+
+msgid "Open URL"
+msgstr "Avaa URL"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH-värivalitsin"
+
+msgid "Color Shade"
+msgstr "Värisävy"
+
+msgid "Symbol Outline"
+msgstr "Symboliluettelo"
+
+msgid "Mouse: ON"
+msgstr "Hiiri: PÄÄLLÄ"
+
+msgid "Mouse: OFF"
+msgstr "Hiiri: POIS"
+
+msgid "Toggle Mouse"
+msgstr "Vaihda hiiri"
+
+msgid "Toggle Comment"
+msgstr "Vaihda kommentti"
+
+msgid "Line Numbers: ON"
+msgstr "Rivinumerot: PÄÄLLÄ"
+
+msgid "Line Numbers: OFF"
+msgstr "Rivinumerot: POIS"
+
+msgid "Toggle Line Numbers"
+msgstr "Rivinumerot"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Virheenkorjain"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Kytkimet"
+
+msgid "Find Files"
+msgstr "Etsi tiedostoja"
+
+msgid "New File"
+msgstr "Uusi tiedosto"
+
+msgid "Live Grep"
+msgstr "Etsi tekstiä"
+
+msgid "Recent Files"
+msgstr "Viimeisimmät tiedostot"
+
+msgid "File Explorer"
+msgstr "Tiedostoselain"
+
+msgid "Configuration"
+msgstr "Asetukset"
+
+msgid "Reload Config"
+msgstr "Lataa asetukset uudelleen"
+
+msgid "Restore Session"
+msgstr "Palauta istunto"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Vaihda Antigravity AI-avustaja (agy)"

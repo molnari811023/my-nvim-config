@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: uk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Згорнути/розгорнути блок"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP-підказка / Перегляд блоку"
+
+msgid "Toggle All Folds"
+msgstr "Згорнути/розгорнути все"
+
+msgid "Previous Buffer"
+msgstr "Попередній буфер"
+
+msgid "Next Buffer"
+msgstr "Наступний буфер"
+
+msgid "Close Buffer"
+msgstr "Закрити буфер"
+
+msgid "Remove Empty Lines"
+msgstr "Видалити порожні рядки"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Quit"
+msgstr "Вийти"
+
+msgid "Quit Without Saving"
+msgstr "Вийти без збереження"
+
+msgid "Dashboard"
+msgstr "Панель"
+
+msgid "Undo Tree"
+msgstr "Дерево скасувань"
+
+msgid "Reload File"
+msgstr "Перезавантажити файл"
+
+msgid "Music"
+msgstr "Музика"
+
+msgid "Music Play/Pause"
+msgstr "Відтворення/Пауза"
+
+msgid "Next Track"
+msgstr "Наступний трек"
+
+msgid "Previous Track"
+msgstr "Попередній трек"
+
+msgid "Toggle Shuffle"
+msgstr "Випадково"
+
+msgid "Current Track"
+msgstr "Поточний трек"
+
+msgid "Debugger Continue"
+msgstr "Продовжити налагодження"
+
+msgid "Toggle Breakpoint"
+msgstr "Точка зупину"
+
+msgid "Debugger Step Over"
+msgstr "Крок з обходом"
+
+msgid "Debugger Step Into"
+msgstr "Крок із заходом"
+
+msgid "Debugger Step Out"
+msgstr "Крок із виходом"
+
+msgid "Toggle Debugger UI"
+msgstr "Інтерфейс налагоджувача"
+
+msgid "Toggle Debugger REPL"
+msgstr "REPL налагоджувача"
+
+msgid "Terminate Debugger"
+msgstr "Зупинити налагодження"
+
+msgid "Yank to History"
+msgstr "Копіювати в історію"
+
+msgid "Paste After"
+msgstr "Вставити після"
+
+msgid "Paste Before"
+msgstr "Вставити до"
+
+msgid "GPut After"
+msgstr "Вставити за курсором"
+
+msgid "GPut Before"
+msgstr "Вставити перед курсором"
+
+msgid "Previous Yank Entry"
+msgstr "Попередній запис"
+
+msgid "Next Yank Entry"
+msgstr "Наступний запис"
+
+msgid "Yank History"
+msgstr "Історія Yank"
+
+msgid "Run Lint"
+msgstr "Запустити Lint"
+
+msgid "Next Git Hunk"
+msgstr "Наступний фрагмент Git"
+
+msgid "Previous Git Hunk"
+msgstr "Попередній фрагмент Git"
+
+msgid "Stage Git Hunk"
+msgstr "Індексувати фрагмент"
+
+msgid "Reset Git Hunk"
+msgstr "Скинути фрагмент"
+
+msgid "Preview Git Hunk"
+msgstr "Попередній перегляд"
+
+msgid "Git Blame Line"
+msgstr "Автор рядка Git"
+
+msgid "Git Diff View"
+msgstr "Перегляд Git Diff"
+
+msgid "Close Git Diff View"
+msgstr "Закрити Git Diff"
+
+msgid "Git File History"
+msgstr "Історія файлу Git"
+
+msgid "Git Project History"
+msgstr "Історія проєкту Git"
+
+msgid "Antigravity Toggle"
+msgstr "Перемкнути Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Чат Antigravity"
+
+msgid "Send Selection to Antigravity"
+msgstr "Надіслати виділення в Antigravity"
+
+msgid "Close Antigravity"
+msgstr "Закрити Antigravity"
+
+msgid "Notification History"
+msgstr "Історія сповіщень"
+
+msgid "Zen Mode"
+msgstr "Дзен-режим"
+
+msgid "Zoom"
+msgstr "Масштаб"
+
+msgid "Indent Guides"
+msgstr "Лінії відступів"
+
+msgid "Word Highlight"
+msgstr "Підсвічування слів"
+
+msgid "Diagnostics"
+msgstr "Діагностика"
+
+msgid "Inlay Hints"
+msgstr "Вбудовані підказки"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Плавне прокручування"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Змінити тему (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Діагностика буфера"
+
+msgid "Format Code"
+msgstr "Форматувати код"
+
+msgid "Open URL"
+msgstr "Відкрити URL"
+
+msgid "OKLCH Color Picker"
+msgstr "Вибір кольору OKLCH"
+
+msgid "Color Shade"
+msgstr "Відтінок кольору"
+
+msgid "Symbol Outline"
+msgstr "Список символів"
+
+msgid "Mouse: ON"
+msgstr "Миша: УВІМК"
+
+msgid "Mouse: OFF"
+msgstr "Миша: ВИМК"
+
+msgid "Toggle Mouse"
+msgstr "Перемкнути мишу"
+
+msgid "Toggle Comment"
+msgstr "Коментар увімк/вимк"
+
+msgid "Line Numbers: ON"
+msgstr "Нумерація рядків: УВІМК"
+
+msgid "Line Numbers: OFF"
+msgstr "Нумерація рядків: ВИМК"
+
+msgid "Toggle Line Numbers"
+msgstr "Нумерація рядків"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Налагоджувач"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Перемикачі"
+
+msgid "Find Files"
+msgstr "Пошук файлів"
+
+msgid "New File"
+msgstr "Новий файл"
+
+msgid "Live Grep"
+msgstr "Пошук тексту"
+
+msgid "Recent Files"
+msgstr "Нещодавні файли"
+
+msgid "File Explorer"
+msgstr "Провідник"
+
+msgid "Configuration"
+msgstr "Конфігурація"
+
+msgid "Reload Config"
+msgstr "Перезавантажити конфіг"
+
+msgid "Restore Session"
+msgstr "Відновити сесію"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Перемкнути ШІ-асистента Antigravity (agy)"

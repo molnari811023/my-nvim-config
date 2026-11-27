@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: sv\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Växla vikning"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP-info / Vikförhandsvisning"
+
+msgid "Toggle All Folds"
+msgstr "Växla alla vikningar"
+
+msgid "Previous Buffer"
+msgstr "Föregående buffert"
+
+msgid "Next Buffer"
+msgstr "Nästa buffert"
+
+msgid "Close Buffer"
+msgstr "Stäng buffert"
+
+msgid "Remove Empty Lines"
+msgstr "Ta bort tomma rader"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "Quit"
+msgstr "Avsluta"
+
+msgid "Quit Without Saving"
+msgstr "Avsluta utan att spara"
+
+msgid "Dashboard"
+msgstr "Instrumentpanel"
+
+msgid "Undo Tree"
+msgstr "Ångra-träd"
+
+msgid "Reload File"
+msgstr "Ladda om fil"
+
+msgid "Music"
+msgstr "Musik"
+
+msgid "Music Play/Pause"
+msgstr "Spela/Pausa"
+
+msgid "Next Track"
+msgstr "Nästa spår"
+
+msgid "Previous Track"
+msgstr "Föregående spår"
+
+msgid "Toggle Shuffle"
+msgstr "Blanda"
+
+msgid "Current Track"
+msgstr "Nuvarande spår"
+
+msgid "Debugger Continue"
+msgstr "Fortsätt felsökning"
+
+msgid "Toggle Breakpoint"
+msgstr "Växla brytpunkt"
+
+msgid "Debugger Step Over"
+msgstr "Stega över"
+
+msgid "Debugger Step Into"
+msgstr "Stega in"
+
+msgid "Debugger Step Out"
+msgstr "Stega ut"
+
+msgid "Toggle Debugger UI"
+msgstr "Växla felsökar-UI"
+
+msgid "Toggle Debugger REPL"
+msgstr "Växla REPL"
+
+msgid "Terminate Debugger"
+msgstr "Avsluta felsökning"
+
+msgid "Yank to History"
+msgstr "Kopiera till historik"
+
+msgid "Paste After"
+msgstr "Klistra in efter"
+
+msgid "Paste Before"
+msgstr "Klistra in före"
+
+msgid "GPut After"
+msgstr "Klistra in efter markör"
+
+msgid "GPut Before"
+msgstr "Klistra in före markör"
+
+msgid "Previous Yank Entry"
+msgstr "Föregående post"
+
+msgid "Next Yank Entry"
+msgstr "Nästa post"
+
+msgid "Yank History"
+msgstr "Yank-historik"
+
+msgid "Run Lint"
+msgstr "Kör Lint"
+
+msgid "Next Git Hunk"
+msgstr "Nästa Git-ändring"
+
+msgid "Previous Git Hunk"
+msgstr "Föregående Git-ändring"
+
+msgid "Stage Git Hunk"
+msgstr "Staga Git-hunk"
+
+msgid "Reset Git Hunk"
+msgstr "Återställ Git-hunk"
+
+msgid "Preview Git Hunk"
+msgstr "Förhandsgranska hunk"
+
+msgid "Git Blame Line"
+msgstr "Git-radförfattare"
+
+msgid "Git Diff View"
+msgstr "Git Diff-vy"
+
+msgid "Close Git Diff View"
+msgstr "Stäng Git Diff-vy"
+
+msgid "Git File History"
+msgstr "Git-filhistorik"
+
+msgid "Git Project History"
+msgstr "Git-projekthistorik"
+
+msgid "Antigravity Toggle"
+msgstr "Växla Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity-chatt"
+
+msgid "Send Selection to Antigravity"
+msgstr "Skicka markering till Antigravity"
+
+msgid "Close Antigravity"
+msgstr "Stäng Antigravity"
+
+msgid "Notification History"
+msgstr "Aviseringshistorik"
+
+msgid "Zen Mode"
+msgstr "Zen-läge"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Indent Guides"
+msgstr "Indragsguider"
+
+msgid "Word Highlight"
+msgstr "Ordmarkering"
+
+msgid "Diagnostics"
+msgstr "Diagnostik"
+
+msgid "Inlay Hints"
+msgstr "Inlay-tips"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Mjuk rullning"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Växla tema (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Buffertdiagnostik"
+
+msgid "Format Code"
+msgstr "Formatera kod"
+
+msgid "Open URL"
+msgstr "Öppna URL"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH-färgväljare"
+
+msgid "Color Shade"
+msgstr "Färgnyans"
+
+msgid "Symbol Outline"
+msgstr "Symbolöversikt"
+
+msgid "Mouse: ON"
+msgstr "Mus: PÅ"
+
+msgid "Mouse: OFF"
+msgstr "Mus: AV"
+
+msgid "Toggle Mouse"
+msgstr "Växla mus"
+
+msgid "Toggle Comment"
+msgstr "Växla kommentar"
+
+msgid "Line Numbers: ON"
+msgstr "Radnummer: PÅ"
+
+msgid "Line Numbers: OFF"
+msgstr "Radnummer: AV"
+
+msgid "Toggle Line Numbers"
+msgstr "Radnummer"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Felsökare"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Växlare"
+
+msgid "Find Files"
+msgstr "Sök filer"
+
+msgid "New File"
+msgstr "Ny fil"
+
+msgid "Live Grep"
+msgstr "Sök text"
+
+msgid "Recent Files"
+msgstr "Senaste filer"
+
+msgid "File Explorer"
+msgstr "Filutforskare"
+
+msgid "Configuration"
+msgstr "Konfiguration"
+
+msgid "Reload Config"
+msgstr "Ladda om config"
+
+msgid "Restore Session"
+msgstr "Återställ session"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Växla Antigravity AI-assistent (agy)"

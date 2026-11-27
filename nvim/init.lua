@@ -18,6 +18,7 @@ else
 end
 vim.g.perl_host_prog = "/usr/bin/perl"
 
+require("config.translate")
 require("config.fix_deprecated")
 require("config.lazy")
 require("config.options")

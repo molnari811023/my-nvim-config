@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Vouw in/uitklappen"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP-info / Vouwvoorbeeld"
+
+msgid "Toggle All Folds"
+msgstr "Alles in/uitklappen"
+
+msgid "Previous Buffer"
+msgstr "Vorige buffer"
+
+msgid "Next Buffer"
+msgstr "Volgende buffer"
+
+msgid "Close Buffer"
+msgstr "Buffer sluiten"
+
+msgid "Remove Empty Lines"
+msgstr "Lege regels verwijderen"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Quit"
+msgstr "Afsluiten"
+
+msgid "Quit Without Saving"
+msgstr "Afsluiten zonder opslaan"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Undo Tree"
+msgstr "Ongedaan-boom"
+
+msgid "Reload File"
+msgstr "Bestand herladen"
+
+msgid "Music"
+msgstr "Muziek"
+
+msgid "Music Play/Pause"
+msgstr "Afspelen/Pauzeren"
+
+msgid "Next Track"
+msgstr "Volgend nummer"
+
+msgid "Previous Track"
+msgstr "Vorig nummer"
+
+msgid "Toggle Shuffle"
+msgstr "Shuffle aan/uit"
+
+msgid "Current Track"
+msgstr "Huidig nummer"
+
+msgid "Debugger Continue"
+msgstr "Debugger hervatten"
+
+msgid "Toggle Breakpoint"
+msgstr "Breekpunt omschakelen"
+
+msgid "Debugger Step Over"
+msgstr "Stap over"
+
+msgid "Debugger Step Into"
+msgstr "Stap in"
+
+msgid "Debugger Step Out"
+msgstr "Stap uit"
+
+msgid "Toggle Debugger UI"
+msgstr "Debugger-UI omschakelen"
+
+msgid "Toggle Debugger REPL"
+msgstr "Debugger-REPL omschakelen"
+
+msgid "Terminate Debugger"
+msgstr "Debugger stoppen"
+
+msgid "Yank to History"
+msgstr "Kopiëren naar geschiedenis"
+
+msgid "Paste After"
+msgstr "Plakken na"
+
+msgid "Paste Before"
+msgstr "Plakken voor"
+
+msgid "GPut After"
+msgstr "Plakken na cursor"
+
+msgid "GPut Before"
+msgstr "Plakken voor cursor"
+
+msgid "Previous Yank Entry"
+msgstr "Vorig item"
+
+msgid "Next Yank Entry"
+msgstr "Volgend item"
+
+msgid "Yank History"
+msgstr "Yank-geschiedenis"
+
+msgid "Run Lint"
+msgstr "Lint uitvoeren"
+
+msgid "Next Git Hunk"
+msgstr "Volgende Git-hunk"
+
+msgid "Previous Git Hunk"
+msgstr "Vorige Git-hunk"
+
+msgid "Stage Git Hunk"
+msgstr "Git-hunk stagen"
+
+msgid "Reset Git Hunk"
+msgstr "Git-hunk resetten"
+
+msgid "Preview Git Hunk"
+msgstr "Git-hunk voorbeeld"
+
+msgid "Git Blame Line"
+msgstr "Git-regel auteur"
+
+msgid "Git Diff View"
+msgstr "Git Diff-weergave"
+
+msgid "Close Git Diff View"
+msgstr "Git Diff-weergave sluiten"
+
+msgid "Git File History"
+msgstr "Git-bestandsgeschiedenis"
+
+msgid "Git Project History"
+msgstr "Git-projectgeschiedenis"
+
+msgid "Antigravity Toggle"
+msgstr "Antigravity omschakelen"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity-chat"
+
+msgid "Send Selection to Antigravity"
+msgstr "Selectie naar Antigravity sturen"
+
+msgid "Close Antigravity"
+msgstr "Antigravity sluiten"
+
+msgid "Notification History"
+msgstr "Meldingsgeschiedenis"
+
+msgid "Zen Mode"
+msgstr "Zen-modus"
+
+msgid "Zoom"
+msgstr "Zoomen"
+
+msgid "Indent Guides"
+msgstr "Inspringhulplijnen"
+
+msgid "Word Highlight"
+msgstr "Woordmarkering"
+
+msgid "Diagnostics"
+msgstr "Diagnostiek"
+
+msgid "Inlay Hints"
+msgstr "Inlay-hints"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Vloeiend scrollen"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Thema wisselen (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Bufferdiagnostiek"
+
+msgid "Format Code"
+msgstr "Code formatteren"
+
+msgid "Open URL"
+msgstr "URL openen"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH-kleurkiezer"
+
+msgid "Color Shade"
+msgstr "Kleurtoon"
+
+msgid "Symbol Outline"
+msgstr "Symbooloverzicht"
+
+msgid "Mouse: ON"
+msgstr "Muis: AAN"
+
+msgid "Mouse: OFF"
+msgstr "Muis: UIT"
+
+msgid "Toggle Mouse"
+msgstr "Muis omschakelen"
+
+msgid "Toggle Comment"
+msgstr "Commentaar omschakelen"
+
+msgid "Line Numbers: ON"
+msgstr "Regelnummers: AAN"
+
+msgid "Line Numbers: OFF"
+msgstr "Regelnummers: UIT"
+
+msgid "Toggle Line Numbers"
+msgstr "Regelnummers"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Debugger"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Schakelaars"
+
+msgid "Find Files"
+msgstr "Bestanden zoeken"
+
+msgid "New File"
+msgstr "Nieuw bestand"
+
+msgid "Live Grep"
+msgstr "Tekst zoeken"
+
+msgid "Recent Files"
+msgstr "Recente bestanden"
+
+msgid "File Explorer"
+msgstr "Verkenner"
+
+msgid "Configuration"
+msgstr "Configuratie"
+
+msgid "Reload Config"
+msgstr "Config herladen"
+
+msgid "Restore Session"
+msgstr "Sessie herstellen"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Antigravity AI-assistent omschakelen (agy)"

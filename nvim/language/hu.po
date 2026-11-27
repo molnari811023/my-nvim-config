@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: hu\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Kódblokk ki/becsukása"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP Hover / Fold betekintés"
+
+msgid "Toggle All Folds"
+msgstr "Összes blokk nyitása/zárása"
+
+msgid "Previous Buffer"
+msgstr "Előző puffer"
+
+msgid "Next Buffer"
+msgstr "Következő puffer"
+
+msgid "Close Buffer"
+msgstr "Puffer bezárása"
+
+msgid "Remove Empty Lines"
+msgstr "Üres sorok törlése"
+
+msgid "Save"
+msgstr "Mentés"
+
+msgid "Quit"
+msgstr "Kilépés"
+
+msgid "Quit Without Saving"
+msgstr "Kilépés mentés nélkül"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Undo Tree"
+msgstr "Undo fa"
+
+msgid "Reload File"
+msgstr "Fájl újratöltése"
+
+msgid "Music"
+msgstr "Zene"
+
+msgid "Music Play/Pause"
+msgstr "Zene lejátszás/szünet"
+
+msgid "Next Track"
+msgstr "Következő szám"
+
+msgid "Previous Track"
+msgstr "Előző szám"
+
+msgid "Toggle Shuffle"
+msgstr "Shuffle ki/be"
+
+msgid "Current Track"
+msgstr "Aktuális szám"
+
+msgid "Debugger Continue"
+msgstr "Debugger folytatás"
+
+msgid "Toggle Breakpoint"
+msgstr "Breakpoint ki/be"
+
+msgid "Debugger Step Over"
+msgstr "Debugger átlépés (step over)"
+
+msgid "Debugger Step Into"
+msgstr "Debugger belépés (step into)"
+
+msgid "Debugger Step Out"
+msgstr "Debugger kilépés (step out)"
+
+msgid "Toggle Debugger UI"
+msgstr "Debugger felület ki/be"
+
+msgid "Toggle Debugger REPL"
+msgstr "Debugger REPL ki/be"
+
+msgid "Terminate Debugger"
+msgstr "Debugger leállítása"
+
+msgid "Yank to History"
+msgstr "Másolás a Yank history-ba"
+
+msgid "Paste After"
+msgstr "Beillesztés másolás után"
+
+msgid "Paste Before"
+msgstr "Beillesztés másolás előtt"
+
+msgid "GPut After"
+msgstr "Beillesztés kurzor után"
+
+msgid "GPut Before"
+msgstr "Beillesztés kurzor előtt"
+
+msgid "Previous Yank Entry"
+msgstr "Előző Yank history elem"
+
+msgid "Next Yank Entry"
+msgstr "Következő Yank history elem"
+
+msgid "Yank History"
+msgstr "Yank history"
+
+msgid "Run Lint"
+msgstr "Lint futtatása"
+
+msgid "Next Git Hunk"
+msgstr "Következő Git módosítás"
+
+msgid "Previous Git Hunk"
+msgstr "Előző Git módosítás"
+
+msgid "Stage Git Hunk"
+msgstr "Git hunk stage"
+
+msgid "Reset Git Hunk"
+msgstr "Git hunk visszaállítása"
+
+msgid "Preview Git Hunk"
+msgstr "Git hunk előnézet"
+
+msgid "Git Blame Line"
+msgstr "Git sor szerzője"
+
+msgid "Git Diff View"
+msgstr "Git diff nézet"
+
+msgid "Close Git Diff View"
+msgstr "Git diff nézet bezárása"
+
+msgid "Git File History"
+msgstr "Git fájl előzmények"
+
+msgid "Git Project History"
+msgstr "Git projekt előzmények"
+
+msgid "Antigravity Toggle"
+msgstr "Antigravity ki/be"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity csevegés"
+
+msgid "Send Selection to Antigravity"
+msgstr "Kijelölés küldése Antigravitynek"
+
+msgid "Close Antigravity"
+msgstr "Antigravity bezárása"
+
+msgid "Notification History"
+msgstr "Értesítés előzmények"
+
+msgid "Zen Mode"
+msgstr "Zen mód"
+
+msgid "Zoom"
+msgstr "Nagyítás"
+
+msgid "Indent Guides"
+msgstr "Behúzás"
+
+msgid "Word Highlight"
+msgstr "Szókiemelés"
+
+msgid "Diagnostics"
+msgstr "Diagnosztika"
+
+msgid "Inlay Hints"
+msgstr "Inlay tippek"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Animáció"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Téma váltás (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Puffer diagnosztika"
+
+msgid "Format Code"
+msgstr "Kód formázása"
+
+msgid "Open URL"
+msgstr "URL megnyitása"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH színválasztó"
+
+msgid "Color Shade"
+msgstr "Színárnyalat"
+
+msgid "Symbol Outline"
+msgstr "Függvényjegyzék"
+
+msgid "Mouse: ON"
+msgstr "Egér: BE"
+
+msgid "Mouse: OFF"
+msgstr "Egér: KI"
+
+msgid "Toggle Mouse"
+msgstr "Egér ki/be"
+
+msgid "Toggle Comment"
+msgstr "Komment ki/be"
+
+msgid "Line Numbers: ON"
+msgstr "Sorszámozás: BE"
+
+msgid "Line Numbers: OFF"
+msgstr "Sorszámozás: KI"
+
+msgid "Toggle Line Numbers"
+msgstr "Sorszámozás ki/be"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Debugger"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Kapcsolók"
+
+msgid "Find Files"
+msgstr "Fájl keresés"
+
+msgid "New File"
+msgstr "Új fájl"
+
+msgid "Live Grep"
+msgstr "Szöveg keresés"
+
+msgid "Recent Files"
+msgstr "Legutóbbi fájlok"
+
+msgid "File Explorer"
+msgstr "Fájlkezelő"
+
+msgid "Configuration"
+msgstr "Konfiguráció"
+
+msgid "Reload Config"
+msgstr "Config újratöltés"
+
+msgid "Restore Session"
+msgstr "Munkamenet visszaállítása"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Antigravity AI asszisztens ki/be (agy)"

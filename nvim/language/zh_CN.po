@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "切换折叠"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP 悬停 / 折叠预览"
+
+msgid "Toggle All Folds"
+msgstr "切换全部折叠"
+
+msgid "Previous Buffer"
+msgstr "上一个缓冲区"
+
+msgid "Next Buffer"
+msgstr "下一个缓冲区"
+
+msgid "Close Buffer"
+msgstr "关闭缓冲区"
+
+msgid "Remove Empty Lines"
+msgstr "删除空行"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Quit"
+msgstr "退出"
+
+msgid "Quit Without Saving"
+msgstr "不保存退出"
+
+msgid "Dashboard"
+msgstr "仪表盘"
+
+msgid "Undo Tree"
+msgstr "撤销树"
+
+msgid "Reload File"
+msgstr "重新加载文件"
+
+msgid "Music"
+msgstr "音乐"
+
+msgid "Music Play/Pause"
+msgstr "播放/暂停"
+
+msgid "Next Track"
+msgstr "下一曲"
+
+msgid "Previous Track"
+msgstr "上一曲"
+
+msgid "Toggle Shuffle"
+msgstr "切换随机播放"
+
+msgid "Current Track"
+msgstr "当前曲目"
+
+msgid "Debugger Continue"
+msgstr "继续调试"
+
+msgid "Toggle Breakpoint"
+msgstr "切换断点"
+
+msgid "Debugger Step Over"
+msgstr "单步跳过"
+
+msgid "Debugger Step Into"
+msgstr "单步进入"
+
+msgid "Debugger Step Out"
+msgstr "单步跳出"
+
+msgid "Toggle Debugger UI"
+msgstr "切换调试界面"
+
+msgid "Toggle Debugger REPL"
+msgstr "切换调试 REPL"
+
+msgid "Terminate Debugger"
+msgstr "停止调试"
+
+msgid "Yank to History"
+msgstr "复制到历史"
+
+msgid "Paste After"
+msgstr "在后粘贴"
+
+msgid "Paste Before"
+msgstr "在前粘贴"
+
+msgid "GPut After"
+msgstr "光标后粘贴"
+
+msgid "GPut Before"
+msgstr "光标前粘贴"
+
+msgid "Previous Yank Entry"
+msgstr "上一条记录"
+
+msgid "Next Yank Entry"
+msgstr "下一条记录"
+
+msgid "Yank History"
+msgstr "剪贴历史"
+
+msgid "Run Lint"
+msgstr "运行 Lint"
+
+msgid "Next Git Hunk"
+msgstr "下一个 Git 区块"
+
+msgid "Previous Git Hunk"
+msgstr "上一个 Git 区块"
+
+msgid "Stage Git Hunk"
+msgstr "暂存 Git 区块"
+
+msgid "Reset Git Hunk"
+msgstr "重置 Git 区块"
+
+msgid "Preview Git Hunk"
+msgstr "预览 Git 区块"
+
+msgid "Git Blame Line"
+msgstr "Git 行作者"
+
+msgid "Git Diff View"
+msgstr "Git Diff 视图"
+
+msgid "Close Git Diff View"
+msgstr "关闭 Git Diff"
+
+msgid "Git File History"
+msgstr "Git 文件历史"
+
+msgid "Git Project History"
+msgstr "Git 项目历史"
+
+msgid "Antigravity Toggle"
+msgstr "切换 Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity 聊天"
+
+msgid "Send Selection to Antigravity"
+msgstr "发送选区到 Antigravity"
+
+msgid "Close Antigravity"
+msgstr "关闭 Antigravity"
+
+msgid "Notification History"
+msgstr "通知历史"
+
+msgid "Zen Mode"
+msgstr "禅模式"
+
+msgid "Zoom"
+msgstr "缩放"
+
+msgid "Indent Guides"
+msgstr "缩进指示线"
+
+msgid "Word Highlight"
+msgstr "单词高亮"
+
+msgid "Diagnostics"
+msgstr "诊断"
+
+msgid "Inlay Hints"
+msgstr "内联提示"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "平滑滚动"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "切换主题 (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "缓冲区诊断"
+
+msgid "Format Code"
+msgstr "格式化代码"
+
+msgid "Open URL"
+msgstr "打开 URL"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH 取色器"
+
+msgid "Color Shade"
+msgstr "色彩明暗"
+
+msgid "Symbol Outline"
+msgstr "符号大纲"
+
+msgid "Mouse: ON"
+msgstr "鼠标: 开启"
+
+msgid "Mouse: OFF"
+msgstr "鼠标: 关闭"
+
+msgid "Toggle Mouse"
+msgstr "切换鼠标"
+
+msgid "Toggle Comment"
+msgstr "切换注释"
+
+msgid "Line Numbers: ON"
+msgstr "行号: 开启"
+
+msgid "Line Numbers: OFF"
+msgstr "行号: 关闭"
+
+msgid "Toggle Line Numbers"
+msgstr "切换行号"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "调试器"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "开关"
+
+msgid "Find Files"
+msgstr "查找文件"
+
+msgid "New File"
+msgstr "新建文件"
+
+msgid "Live Grep"
+msgstr "搜索文本"
+
+msgid "Recent Files"
+msgstr "最近文件"
+
+msgid "File Explorer"
+msgstr "文件管理器"
+
+msgid "Configuration"
+msgstr "配置"
+
+msgid "Reload Config"
+msgstr "重载配置"
+
+msgid "Restore Session"
+msgstr "恢复会话"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "切换 Antigravity AI 助手 (agy)"

@@ -1,22 +1,29 @@
 # my-nvim-config
 
-> [!NOTE]
-> **🇭🇺 Fontos megjegyzés / Important Note:**  
-> Ez a Neovim konfiguráció személyes biztonsági mentésként került feltöltésre a saját mindennapi munkafolyamatomhoz, ezért a menük, billentyűkombinációk és leírások jelentős része **magyar nyelvű**.  
-> Ha magyar vagy és tetszik, használd egészséggel! Aki pedig nem érti a menüket vagy a konfigot: *sorry*, ez elsősorban saját használatra készült személyes mentésként!
-> 
-> *(For international visitors: This is a personal backup tailored to my specific workflow, using Hungarian language for custom menus and annotations.)*
-
-Complete, reproducible Neovim configuration and Arch Linux development environment setup.
+Complete, reproducible Neovim configuration and Arch Linux development environment setup with **22-language UI localization**.
 
 ## Features
 
+- **Multi-language UI (22 languages)**: Pure-Lua GNU gettext (`.mo`) localization engine (`lua/config/translate.lua`, exposing `get_tr()`) that automatically detects your system locale (`LC_ALL`, `LC_MESSAGES`, `LANG`, `LANGUAGE`) for keymaps, `which-key` groups, Snacks Dashboard actions, and custom commands.
 - **Modern Neovim 0.10+ / 0.12+ configuration** with Lua, `lazy.nvim`, and pinned plugin commits (`lazy-lock.json`).
 - **KDE Plasma & Breeze theme integration** with dynamic dark/light palette awareness.
 - **Full LSP, Completion, and Treesitter**: Mason integration, `nvim-cmp`, `LuaSnip`, `conform.nvim` formatters, and linting.
 - **Antigravity CLI integration** (`antigravity-cli.nvim`).
 - **Development Providers**: Configured Node.js, Python (`pynvim`), Ruby, and Perl providers.
 - **One-command automated installer** for fresh Arch Linux systems.
+
+## Localization (22 Languages)
+
+All custom menus, `which-key` groups, keymap descriptions, Snacks Dashboard items, and notifications are localized via `lua/config/translate.lua` (`_G.get_tr`) using compiled GNU gettext `.mo` catalogs in `nvim/language/`:
+
+- **Supported languages (`22`)**: `en`, `hu`, `de`, `fr`, `es`, `it`, `nl`, `pl`, `pt`, `ru`, `uk`, `cs`, `ro`, `sv`, `da`, `fi`, `hr`, `tr`, `ar`, `ja`, `ko`, `zh_CN`.
+- **Automatic detection**: Reads `LC_ALL`, `LC_MESSAGES`, `LANG`, and `LANGUAGE` at startup, falling back to `en.mo` / English `msgid` strings if a locale is unavailable.
+- **Test a specific language**:
+  ```bash
+  LANG=hu_HU.UTF-8 nvim
+  LANG=de_DE.UTF-8 nvim
+  LANG=ja_JP.UTF-8 nvim
+  ```
 
 ## Quick Installation (Fresh Arch Linux)
 
@@ -46,9 +53,10 @@ my-nvim-config/
 ├── bash/
 │   └── bashrc_additions.sh     # PATH and provider exports for ~/.bashrc
 ├── nvim/                       # Complete ~/.config/nvim deployment directory
-│   ├── init.lua                # Entry point
+│   ├── init.lua                # Entry point (loads config.translate first)
 │   ├── lazy-lock.json          # Pinned plugin lockfile
-│   ├── lua/                    # Modules (plugins, breeze, lsp, core)
+│   ├── language/               # GNU gettext (.pot, .po, .mo) catalogs (22 languages)
+│   ├── lua/                    # Modules (config/translate.lua, plugins, breeze, lsp)
 │   ├── colors/                 # Custom schemes
 │   └── setup_nvim_providers.sh # Provider builder script
 └── README.md

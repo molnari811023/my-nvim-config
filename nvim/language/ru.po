@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Свернуть/развернуть блок"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP-подсказка / Просмотр блока"
+
+msgid "Toggle All Folds"
+msgstr "Свернуть/развернуть всё"
+
+msgid "Previous Buffer"
+msgstr "Предыдущий буфер"
+
+msgid "Next Buffer"
+msgstr "Следующий буфер"
+
+msgid "Close Buffer"
+msgstr "Закрыть буфер"
+
+msgid "Remove Empty Lines"
+msgstr "Удалить пустые строки"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Quit"
+msgstr "Выйти"
+
+msgid "Quit Without Saving"
+msgstr "Выйти без сохранения"
+
+msgid "Dashboard"
+msgstr "Панель"
+
+msgid "Undo Tree"
+msgstr "Дерево отмен"
+
+msgid "Reload File"
+msgstr "Перезагрузить файл"
+
+msgid "Music"
+msgstr "Музыка"
+
+msgid "Music Play/Pause"
+msgstr "Воспроизведение/Пауза"
+
+msgid "Next Track"
+msgstr "Следующий трек"
+
+msgid "Previous Track"
+msgstr "Предыдущий трек"
+
+msgid "Toggle Shuffle"
+msgstr "Случайно"
+
+msgid "Current Track"
+msgstr "Текущий трек"
+
+msgid "Debugger Continue"
+msgstr "Продолжить отладку"
+
+msgid "Toggle Breakpoint"
+msgstr "Точка останова"
+
+msgid "Debugger Step Over"
+msgstr "Шаг с обходом"
+
+msgid "Debugger Step Into"
+msgstr "Шаг с заходом"
+
+msgid "Debugger Step Out"
+msgstr "Шаг с выходом"
+
+msgid "Toggle Debugger UI"
+msgstr "Интерфейс отладчика"
+
+msgid "Toggle Debugger REPL"
+msgstr "REPL отладчика"
+
+msgid "Terminate Debugger"
+msgstr "Остановить отладку"
+
+msgid "Yank to History"
+msgstr "Копировать в историю"
+
+msgid "Paste After"
+msgstr "Вставить после"
+
+msgid "Paste Before"
+msgstr "Вставить до"
+
+msgid "GPut After"
+msgstr "Вставить за курсором"
+
+msgid "GPut Before"
+msgstr "Вставить перед курсором"
+
+msgid "Previous Yank Entry"
+msgstr "Предыдущая запись"
+
+msgid "Next Yank Entry"
+msgstr "Следующая запись"
+
+msgid "Yank History"
+msgstr "История Yank"
+
+msgid "Run Lint"
+msgstr "Запустить Lint"
+
+msgid "Next Git Hunk"
+msgstr "Следующий фрагмент Git"
+
+msgid "Previous Git Hunk"
+msgstr "Предыдущий фрагмент Git"
+
+msgid "Stage Git Hunk"
+msgstr "Индексировать фрагмент"
+
+msgid "Reset Git Hunk"
+msgstr "Сбросить фрагмент"
+
+msgid "Preview Git Hunk"
+msgstr "Предпросмотр фрагмента"
+
+msgid "Git Blame Line"
+msgstr "Автор строки Git"
+
+msgid "Git Diff View"
+msgstr "Просмотр Git Diff"
+
+msgid "Close Git Diff View"
+msgstr "Закрыть Git Diff"
+
+msgid "Git File History"
+msgstr "История файла Git"
+
+msgid "Git Project History"
+msgstr "История проекта Git"
+
+msgid "Antigravity Toggle"
+msgstr "Переключить Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Чат Antigravity"
+
+msgid "Send Selection to Antigravity"
+msgstr "Отправить выделение в Antigravity"
+
+msgid "Close Antigravity"
+msgstr "Закрыть Antigravity"
+
+msgid "Notification History"
+msgstr "История уведомлений"
+
+msgid "Zen Mode"
+msgstr "Дзен-режим"
+
+msgid "Zoom"
+msgstr "Масштаб"
+
+msgid "Indent Guides"
+msgstr "Направляющие отступов"
+
+msgid "Word Highlight"
+msgstr "Подсветка слов"
+
+msgid "Diagnostics"
+msgstr "Диагностика"
+
+msgid "Inlay Hints"
+msgstr "Подсказки типов"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Плавная прокрутка"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Сменить тему (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Диагностика буфера"
+
+msgid "Format Code"
+msgstr "Форматировать код"
+
+msgid "Open URL"
+msgstr "Открыть URL"
+
+msgid "OKLCH Color Picker"
+msgstr "Выбор цвета OKLCH"
+
+msgid "Color Shade"
+msgstr "Оттенок цвета"
+
+msgid "Symbol Outline"
+msgstr "Список символов"
+
+msgid "Mouse: ON"
+msgstr "Мышь: ВКЛ"
+
+msgid "Mouse: OFF"
+msgstr "Мышь: ВЫКЛ"
+
+msgid "Toggle Mouse"
+msgstr "Переключить мышь"
+
+msgid "Toggle Comment"
+msgstr "Комментарий вкл/выкл"
+
+msgid "Line Numbers: ON"
+msgstr "Нумерация строк: ВКЛ"
+
+msgid "Line Numbers: OFF"
+msgstr "Нумерация строк: ВЫКЛ"
+
+msgid "Toggle Line Numbers"
+msgstr "Нумерация строк"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Отладчик"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Переключатели"
+
+msgid "Find Files"
+msgstr "Поиск файлов"
+
+msgid "New File"
+msgstr "Новый файл"
+
+msgid "Live Grep"
+msgstr "Поиск текста"
+
+msgid "Recent Files"
+msgstr "Недавние файлы"
+
+msgid "File Explorer"
+msgstr "Проводник"
+
+msgid "Configuration"
+msgstr "Конфигурация"
+
+msgid "Reload Config"
+msgstr "Перезагрузить конфиг"
+
+msgid "Restore Session"
+msgstr "Восстановить сессию"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Переключить ИИ-ассистента Antigravity (agy)"

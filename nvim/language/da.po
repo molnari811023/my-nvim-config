@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: da\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Skift foldning"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP-info / Fold-visning"
+
+msgid "Toggle All Folds"
+msgstr "Skift alle foldninger"
+
+msgid "Previous Buffer"
+msgstr "Forrige buffer"
+
+msgid "Next Buffer"
+msgstr "Næste buffer"
+
+msgid "Close Buffer"
+msgstr "Luk buffer"
+
+msgid "Remove Empty Lines"
+msgstr "Fjern tomme linjer"
+
+msgid "Save"
+msgstr "Gem"
+
+msgid "Quit"
+msgstr "Afslut"
+
+msgid "Quit Without Saving"
+msgstr "Afslut uden at gemme"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Undo Tree"
+msgstr "Fortryd-træ"
+
+msgid "Reload File"
+msgstr "Genindlæs fil"
+
+msgid "Music"
+msgstr "Musik"
+
+msgid "Music Play/Pause"
+msgstr "Afspil/Pause"
+
+msgid "Next Track"
+msgstr "Næste spor"
+
+msgid "Previous Track"
+msgstr "Forrige spor"
+
+msgid "Toggle Shuffle"
+msgstr "Bland"
+
+msgid "Current Track"
+msgstr "Aktuelt spor"
+
+msgid "Debugger Continue"
+msgstr "Fortsæt fejlfinder"
+
+msgid "Toggle Breakpoint"
+msgstr "Skift breakpoint"
+
+msgid "Debugger Step Over"
+msgstr "Trin over"
+
+msgid "Debugger Step Into"
+msgstr "Trin ind"
+
+msgid "Debugger Step Out"
+msgstr "Trin ud"
+
+msgid "Toggle Debugger UI"
+msgstr "Skift fejlfinder-UI"
+
+msgid "Toggle Debugger REPL"
+msgstr "Skift REPL"
+
+msgid "Terminate Debugger"
+msgstr "Stop fejlfinder"
+
+msgid "Yank to History"
+msgstr "Kopiér til historik"
+
+msgid "Paste After"
+msgstr "Indsæt efter"
+
+msgid "Paste Before"
+msgstr "Indsæt før"
+
+msgid "GPut After"
+msgstr "Indsæt efter markør"
+
+msgid "GPut Before"
+msgstr "Indsæt før markør"
+
+msgid "Previous Yank Entry"
+msgstr "Forrige post"
+
+msgid "Next Yank Entry"
+msgstr "Næste post"
+
+msgid "Yank History"
+msgstr "Yank-historik"
+
+msgid "Run Lint"
+msgstr "Kør Lint"
+
+msgid "Next Git Hunk"
+msgstr "Næste Git-ændring"
+
+msgid "Previous Git Hunk"
+msgstr "Forrige Git-ændring"
+
+msgid "Stage Git Hunk"
+msgstr "Stage Git-hunk"
+
+msgid "Reset Git Hunk"
+msgstr "Nulstil Git-hunk"
+
+msgid "Preview Git Hunk"
+msgstr "Forhåndsvis hunk"
+
+msgid "Git Blame Line"
+msgstr "Git-linjeforfatter"
+
+msgid "Git Diff View"
+msgstr "Git Diff-visning"
+
+msgid "Close Git Diff View"
+msgstr "Luk Git Diff"
+
+msgid "Git File History"
+msgstr "Git-filhistorik"
+
+msgid "Git Project History"
+msgstr "Git-projekthistorik"
+
+msgid "Antigravity Toggle"
+msgstr "Skift Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity-chat"
+
+msgid "Send Selection to Antigravity"
+msgstr "Send markering til Antigravity"
+
+msgid "Close Antigravity"
+msgstr "Luk Antigravity"
+
+msgid "Notification History"
+msgstr "Notifikationshistorik"
+
+msgid "Zen Mode"
+msgstr "Zen-tilstand"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Indent Guides"
+msgstr "Indrykningslinjer"
+
+msgid "Word Highlight"
+msgstr "Ordfremhævning"
+
+msgid "Diagnostics"
+msgstr "Diagnostik"
+
+msgid "Inlay Hints"
+msgstr "Inlay-hints"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Blød rulning"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Skift tema (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Bufferdiagnostik"
+
+msgid "Format Code"
+msgstr "Formatér kode"
+
+msgid "Open URL"
+msgstr "Åbn URL"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH-farvevælger"
+
+msgid "Color Shade"
+msgstr "Farvenuance"
+
+msgid "Symbol Outline"
+msgstr "Symboloversigt"
+
+msgid "Mouse: ON"
+msgstr "Mus: TIL"
+
+msgid "Mouse: OFF"
+msgstr "Mus: FRA"
+
+msgid "Toggle Mouse"
+msgstr "Skift mus"
+
+msgid "Toggle Comment"
+msgstr "Skift kommentar"
+
+msgid "Line Numbers: ON"
+msgstr "Linjenumre: TIL"
+
+msgid "Line Numbers: OFF"
+msgstr "Linjenumre: FRA"
+
+msgid "Toggle Line Numbers"
+msgstr "Linjenumre"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Fejlfinder"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Kontakter"
+
+msgid "Find Files"
+msgstr "Find filer"
+
+msgid "New File"
+msgstr "Ny fil"
+
+msgid "Live Grep"
+msgstr "Søg tekst"
+
+msgid "Recent Files"
+msgstr "Seneste filer"
+
+msgid "File Explorer"
+msgstr "Filudforsker"
+
+msgid "Configuration"
+msgstr "Konfiguration"
+
+msgid "Reload Config"
+msgstr "Genindlæs config"
+
+msgid "Restore Session"
+msgstr "Gendan session"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Skift Antigravity AI-assistent (agy)"

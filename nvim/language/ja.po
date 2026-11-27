@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "折りたたみ切替"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP ホバー / 折りたたみプレビュー"
+
+msgid "Toggle All Folds"
+msgstr "すべて折りたたみ切替"
+
+msgid "Previous Buffer"
+msgstr "前のバッファ"
+
+msgid "Next Buffer"
+msgstr "次のバッファ"
+
+msgid "Close Buffer"
+msgstr "バッファを閉じる"
+
+msgid "Remove Empty Lines"
+msgstr "空行を削除"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Quit"
+msgstr "終了"
+
+msgid "Quit Without Saving"
+msgstr "保存せず終了"
+
+msgid "Dashboard"
+msgstr "ダッシュボード"
+
+msgid "Undo Tree"
+msgstr "アンドゥツリー"
+
+msgid "Reload File"
+msgstr "ファイルを再読込"
+
+msgid "Music"
+msgstr "音楽"
+
+msgid "Music Play/Pause"
+msgstr "再生/一時停止"
+
+msgid "Next Track"
+msgstr "次の曲"
+
+msgid "Previous Track"
+msgstr "前の曲"
+
+msgid "Toggle Shuffle"
+msgstr "シャッフル切替"
+
+msgid "Current Track"
+msgstr "現在の曲"
+
+msgid "Debugger Continue"
+msgstr "デバッガ続行"
+
+msgid "Toggle Breakpoint"
+msgstr "ブレークポイント切替"
+
+msgid "Debugger Step Over"
+msgstr "ステップオーバー"
+
+msgid "Debugger Step Into"
+msgstr "ステップイン"
+
+msgid "Debugger Step Out"
+msgstr "ステップアウト"
+
+msgid "Toggle Debugger UI"
+msgstr "デバッガUI切替"
+
+msgid "Toggle Debugger REPL"
+msgstr "デバッガREPL切替"
+
+msgid "Terminate Debugger"
+msgstr "デバッガ停止"
+
+msgid "Yank to History"
+msgstr "履歴にコピー"
+
+msgid "Paste After"
+msgstr "後ろに貼り付け"
+
+msgid "Paste Before"
+msgstr "前に貼り付け"
+
+msgid "GPut After"
+msgstr "カーソル後に貼り付け"
+
+msgid "GPut Before"
+msgstr "カーソル前に貼り付け"
+
+msgid "Previous Yank Entry"
+msgstr "前の履歴"
+
+msgid "Next Yank Entry"
+msgstr "次の履歴"
+
+msgid "Yank History"
+msgstr "Yank履歴"
+
+msgid "Run Lint"
+msgstr "Lintを実行"
+
+msgid "Next Git Hunk"
+msgstr "次のGit変更"
+
+msgid "Previous Git Hunk"
+msgstr "前のGit変更"
+
+msgid "Stage Git Hunk"
+msgstr "Gitハンクをステージ"
+
+msgid "Reset Git Hunk"
+msgstr "Gitハンクをリセット"
+
+msgid "Preview Git Hunk"
+msgstr "Gitハンクをプレビュー"
+
+msgid "Git Blame Line"
+msgstr "Git行のBlame"
+
+msgid "Git Diff View"
+msgstr "Git Diff表示"
+
+msgid "Close Git Diff View"
+msgstr "Git Diffを閉じる"
+
+msgid "Git File History"
+msgstr "Gitファイル履歴"
+
+msgid "Git Project History"
+msgstr "Gitプロジェクト履歴"
+
+msgid "Antigravity Toggle"
+msgstr "Antigravity切替"
+
+msgid "Antigravity Chat"
+msgstr "Antigravityチャット"
+
+msgid "Send Selection to Antigravity"
+msgstr "選択範囲をAntigravityへ送信"
+
+msgid "Close Antigravity"
+msgstr "Antigravityを閉じる"
+
+msgid "Notification History"
+msgstr "通知履歴"
+
+msgid "Zen Mode"
+msgstr "Zenモード"
+
+msgid "Zoom"
+msgstr "ズーム"
+
+msgid "Indent Guides"
+msgstr "インデントガイド"
+
+msgid "Word Highlight"
+msgstr "単語ハイライト"
+
+msgid "Diagnostics"
+msgstr "診断"
+
+msgid "Inlay Hints"
+msgstr "インレイヒント"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "スムーズスクロール"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "テーマ切替 (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "バッファ診断"
+
+msgid "Format Code"
+msgstr "コード整形"
+
+msgid "Open URL"
+msgstr "URLを開く"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCHカラーピッカー"
+
+msgid "Color Shade"
+msgstr "色の濃淡"
+
+msgid "Symbol Outline"
+msgstr "シンボル一覧"
+
+msgid "Mouse: ON"
+msgstr "マウス: オン"
+
+msgid "Mouse: OFF"
+msgstr "マウス: オフ"
+
+msgid "Toggle Mouse"
+msgstr "マウス切替"
+
+msgid "Toggle Comment"
+msgstr "コメント切替"
+
+msgid "Line Numbers: ON"
+msgstr "行番号: オン"
+
+msgid "Line Numbers: OFF"
+msgstr "行番号: オフ"
+
+msgid "Toggle Line Numbers"
+msgstr "行番号切替"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "デバッガ"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "トグル"
+
+msgid "Find Files"
+msgstr "ファイル検索"
+
+msgid "New File"
+msgstr "新規ファイル"
+
+msgid "Live Grep"
+msgstr "テキスト検索"
+
+msgid "Recent Files"
+msgstr "最近のファイル"
+
+msgid "File Explorer"
+msgstr "ファイルエクスプローラー"
+
+msgid "Configuration"
+msgstr "設定"
+
+msgid "Reload Config"
+msgstr "設定を再読込"
+
+msgid "Restore Session"
+msgstr "セッション復元"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Antigravity AIアシスタント切替 (agy)"

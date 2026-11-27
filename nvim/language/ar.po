@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "تبديل الطي"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "معلومات LSP / معاينة الطي"
+
+msgid "Toggle All Folds"
+msgstr "تبديل كل الطيات"
+
+msgid "Previous Buffer"
+msgstr "المخزن المؤقت السابق"
+
+msgid "Next Buffer"
+msgstr "المخزن المؤقت التالي"
+
+msgid "Close Buffer"
+msgstr "إغلاق المخزن المؤقت"
+
+msgid "Remove Empty Lines"
+msgstr "إزالة الأسطر الفارغة"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Quit"
+msgstr "خروج"
+
+msgid "Quit Without Saving"
+msgstr "خروج دون حفظ"
+
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+msgid "Undo Tree"
+msgstr "شجرة التراجع"
+
+msgid "Reload File"
+msgstr "إعادة تحميل الملف"
+
+msgid "Music"
+msgstr "موسيقى"
+
+msgid "Music Play/Pause"
+msgstr "تشغيل/إيقاف مؤقت"
+
+msgid "Next Track"
+msgstr "المسار التالي"
+
+msgid "Previous Track"
+msgstr "المسار السابق"
+
+msgid "Toggle Shuffle"
+msgstr "تبديل العشوائي"
+
+msgid "Current Track"
+msgstr "المسار الحالي"
+
+msgid "Debugger Continue"
+msgstr "متابعة المصحح"
+
+msgid "Toggle Breakpoint"
+msgstr "تبديل نقطة التوقف"
+
+msgid "Debugger Step Over"
+msgstr "تخطي الخطوة"
+
+msgid "Debugger Step Into"
+msgstr "الدخول في الخطوة"
+
+msgid "Debugger Step Out"
+msgstr "الخروج من الخطوة"
+
+msgid "Toggle Debugger UI"
+msgstr "تبديل واجهة المصحح"
+
+msgid "Toggle Debugger REPL"
+msgstr "تبديل REPL"
+
+msgid "Terminate Debugger"
+msgstr "إيقاف المصحح"
+
+msgid "Yank to History"
+msgstr "نسخ إلى السجل"
+
+msgid "Paste After"
+msgstr "لصق بعد"
+
+msgid "Paste Before"
+msgstr "لصق قبل"
+
+msgid "GPut After"
+msgstr "لصق بعد المؤشر"
+
+msgid "GPut Before"
+msgstr "لصق قبل المؤشر"
+
+msgid "Previous Yank Entry"
+msgstr "الإدخال السابق"
+
+msgid "Next Yank Entry"
+msgstr "الإدخال التالي"
+
+msgid "Yank History"
+msgstr "سجل النسخ"
+
+msgid "Run Lint"
+msgstr "تشغيل Lint"
+
+msgid "Next Git Hunk"
+msgstr "تغيير Git التالي"
+
+msgid "Previous Git Hunk"
+msgstr "تغيير Git السابق"
+
+msgid "Stage Git Hunk"
+msgstr "تجهيز مقطع Git"
+
+msgid "Reset Git Hunk"
+msgstr "إعادة تعيين مقطع Git"
+
+msgid "Preview Git Hunk"
+msgstr "معاينة مقطع Git"
+
+msgid "Git Blame Line"
+msgstr "مؤلف سطر Git"
+
+msgid "Git Diff View"
+msgstr "عرض Git Diff"
+
+msgid "Close Git Diff View"
+msgstr "إغلاق Git Diff"
+
+msgid "Git File History"
+msgstr "سجل ملف Git"
+
+msgid "Git Project History"
+msgstr "سجل مشروع Git"
+
+msgid "Antigravity Toggle"
+msgstr "تبديل Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "محادثة Antigravity"
+
+msgid "Send Selection to Antigravity"
+msgstr "إرسال التحديد إلى Antigravity"
+
+msgid "Close Antigravity"
+msgstr "إغلاق Antigravity"
+
+msgid "Notification History"
+msgstr "سجل الإشعارات"
+
+msgid "Zen Mode"
+msgstr "وضع زن"
+
+msgid "Zoom"
+msgstr "تكبير"
+
+msgid "Indent Guides"
+msgstr "أدلة المسافة البادئة"
+
+msgid "Word Highlight"
+msgstr "تمييز الكلمات"
+
+msgid "Diagnostics"
+msgstr "التشخيصات"
+
+msgid "Inlay Hints"
+msgstr "تلميحات مدمجة"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "تمرير سلس"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "تبديل السمة (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "تشخيصات المخزن المؤقت"
+
+msgid "Format Code"
+msgstr "تنسيق الكود"
+
+msgid "Open URL"
+msgstr "فتح الرابط"
+
+msgid "OKLCH Color Picker"
+msgstr "منتقي ألوان OKLCH"
+
+msgid "Color Shade"
+msgstr "تدرج اللون"
+
+msgid "Symbol Outline"
+msgstr "مخطط الرموز"
+
+msgid "Mouse: ON"
+msgstr "الفأرة: تشغيل"
+
+msgid "Mouse: OFF"
+msgstr "الفأرة: إيقاف"
+
+msgid "Toggle Mouse"
+msgstr "تبديل الفأرة"
+
+msgid "Toggle Comment"
+msgstr "تبديل التعليق"
+
+msgid "Line Numbers: ON"
+msgstr "أرقام الأسطر: تشغيل"
+
+msgid "Line Numbers: OFF"
+msgstr "أرقام الأسطر: إيقاف"
+
+msgid "Toggle Line Numbers"
+msgstr "أرقام الأسطر"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "المصحح"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "المفاتيح"
+
+msgid "Find Files"
+msgstr "البحث عن ملفات"
+
+msgid "New File"
+msgstr "ملف جديد"
+
+msgid "Live Grep"
+msgstr "البحث في النص"
+
+msgid "Recent Files"
+msgstr "الملفات الأخيرة"
+
+msgid "File Explorer"
+msgstr "مستكشف الملفات"
+
+msgid "Configuration"
+msgstr "الإعدادات"
+
+msgid "Reload Config"
+msgstr "إعادة تحميل الإعدادات"
+
+msgid "Restore Session"
+msgstr "استعادة الجلسة"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "تبديل مساعد الذكاء الاصطناعي Antigravity (agy)"

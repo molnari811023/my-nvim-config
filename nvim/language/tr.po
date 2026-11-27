@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Katlamayı Aç/Kapat"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP Bilgi / Katlama Önizleme"
+
+msgid "Toggle All Folds"
+msgstr "Tüm Katlamaları Aç/Kapat"
+
+msgid "Previous Buffer"
+msgstr "Önceki Tampon"
+
+msgid "Next Buffer"
+msgstr "Sonraki Tampon"
+
+msgid "Close Buffer"
+msgstr "Tamponu Kapat"
+
+msgid "Remove Empty Lines"
+msgstr "Boş Satırları Sil"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Quit"
+msgstr "Çık"
+
+msgid "Quit Without Saving"
+msgstr "Kaydetmeden Çık"
+
+msgid "Dashboard"
+msgstr "Kontrol Paneli"
+
+msgid "Undo Tree"
+msgstr "Geri Alma Ağacı"
+
+msgid "Reload File"
+msgstr "Dosyayı Yeniden Yükle"
+
+msgid "Music"
+msgstr "Müzik"
+
+msgid "Music Play/Pause"
+msgstr "Oynat/Duraklat"
+
+msgid "Next Track"
+msgstr "Sonraki Parça"
+
+msgid "Previous Track"
+msgstr "Önceki Parça"
+
+msgid "Toggle Shuffle"
+msgstr "Karıştır"
+
+msgid "Current Track"
+msgstr "Geçerli Parça"
+
+msgid "Debugger Continue"
+msgstr "Hata Ayıklamaya Devam Et"
+
+msgid "Toggle Breakpoint"
+msgstr "Kesme Noktası Aç/Kapat"
+
+msgid "Debugger Step Over"
+msgstr "Üzerinden Atla"
+
+msgid "Debugger Step Into"
+msgstr "İçine Gir"
+
+msgid "Debugger Step Out"
+msgstr "Dışına Çık"
+
+msgid "Toggle Debugger UI"
+msgstr "Hata Ayıklayıcı Arayüzü"
+
+msgid "Toggle Debugger REPL"
+msgstr "REPL Aç/Kapat"
+
+msgid "Terminate Debugger"
+msgstr "Hata Ayıklamayı Durdur"
+
+msgid "Yank to History"
+msgstr "Geçmişe Kopyala"
+
+msgid "Paste After"
+msgstr "Sonrasına Yapıştır"
+
+msgid "Paste Before"
+msgstr "Öncesine Yapıştır"
+
+msgid "GPut After"
+msgstr "İmleçten Sonra Yapıştır"
+
+msgid "GPut Before"
+msgstr "İmleçten Önce Yapıştır"
+
+msgid "Previous Yank Entry"
+msgstr "Önceki Girdi"
+
+msgid "Next Yank Entry"
+msgstr "Sonraki Girdi"
+
+msgid "Yank History"
+msgstr "Yank Geçmişi"
+
+msgid "Run Lint"
+msgstr "Lint Çalıştır"
+
+msgid "Next Git Hunk"
+msgstr "Sonraki Git Değişikliği"
+
+msgid "Previous Git Hunk"
+msgstr "Önceki Git Değişikliği"
+
+msgid "Stage Git Hunk"
+msgstr "Git Hunk Hazırla"
+
+msgid "Reset Git Hunk"
+msgstr "Git Hunk Sıfırla"
+
+msgid "Preview Git Hunk"
+msgstr "Git Hunk Önizleme"
+
+msgid "Git Blame Line"
+msgstr "Git Satır Yazarı"
+
+msgid "Git Diff View"
+msgstr "Git Diff Görünümü"
+
+msgid "Close Git Diff View"
+msgstr "Git Diff Kapat"
+
+msgid "Git File History"
+msgstr "Git Dosya Geçmişi"
+
+msgid "Git Project History"
+msgstr "Git Proje Geçmişi"
+
+msgid "Antigravity Toggle"
+msgstr "Antigravity Aç/Kapat"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity Sohbet"
+
+msgid "Send Selection to Antigravity"
+msgstr "Seçimi Antigravity'ye Gönder"
+
+msgid "Close Antigravity"
+msgstr "Antigravity'yi Kapat"
+
+msgid "Notification History"
+msgstr "Bildirim Geçmişi"
+
+msgid "Zen Mode"
+msgstr "Zen Modu"
+
+msgid "Zoom"
+msgstr "Yakınlaştır"
+
+msgid "Indent Guides"
+msgstr "Girinti Kılavuzları"
+
+msgid "Word Highlight"
+msgstr "Kelime Vurgulama"
+
+msgid "Diagnostics"
+msgstr "Tanılama"
+
+msgid "Inlay Hints"
+msgstr "Satır İçi İpuçları"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Yumuşak Kaydırma"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Tema Değiştir (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Tampon Tanılama"
+
+msgid "Format Code"
+msgstr "Kodu Biçimlendir"
+
+msgid "Open URL"
+msgstr "URL Aç"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH Renk Seçici"
+
+msgid "Color Shade"
+msgstr "Renk Tonu"
+
+msgid "Symbol Outline"
+msgstr "Sembol Anahattı"
+
+msgid "Mouse: ON"
+msgstr "Fare: AÇIK"
+
+msgid "Mouse: OFF"
+msgstr "Fare: KAPALI"
+
+msgid "Toggle Mouse"
+msgstr "Fareyi Aç/Kapat"
+
+msgid "Toggle Comment"
+msgstr "Yorumu Aç/Kapat"
+
+msgid "Line Numbers: ON"
+msgstr "Satır Numaraları: AÇIK"
+
+msgid "Line Numbers: OFF"
+msgstr "Satır Numaraları: KAPALI"
+
+msgid "Toggle Line Numbers"
+msgstr "Satır Numaraları"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Hata Ayıklayıcı"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Anahtarlar"
+
+msgid "Find Files"
+msgstr "Dosya Bul"
+
+msgid "New File"
+msgstr "Yeni Dosya"
+
+msgid "Live Grep"
+msgstr "Metin Ara"
+
+msgid "Recent Files"
+msgstr "Son Dosyalar"
+
+msgid "File Explorer"
+msgstr "Dosya Gezgini"
+
+msgid "Configuration"
+msgstr "Yapılandırma"
+
+msgid "Reload Config"
+msgstr "Ayarları Yenile"
+
+msgid "Restore Session"
+msgstr "Oturumu Geri Yükle"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Antigravity Yapay Zeka Asistanı (agy)"

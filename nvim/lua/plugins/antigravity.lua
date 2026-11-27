@@ -14,7 +14,7 @@ return {
 
     vim.api.nvim_create_user_command("Agy", function()
       ag.toggle()
-    end, { desc = "Toggle Antigravity AI Assistant (agy)" })
+    end, { desc = (_G.get_tr or require("config.translate").tr)("Toggle Antigravity AI Assistant (agy)") })
 
     -- Tényleges kijelölt kód átadása az Antigravity CLI-nek
     ag.ask_selection = function()

@@ -1,0 +1,267 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Toggle Fold"
+msgstr ""
+
+msgid "LSP Hover / Fold Peek"
+msgstr ""
+
+msgid "Toggle All Folds"
+msgstr ""
+
+msgid "Previous Buffer"
+msgstr ""
+
+msgid "Next Buffer"
+msgstr ""
+
+msgid "Close Buffer"
+msgstr ""
+
+msgid "Remove Empty Lines"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Quit"
+msgstr ""
+
+msgid "Quit Without Saving"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Undo Tree"
+msgstr ""
+
+msgid "Reload File"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Music Play/Pause"
+msgstr ""
+
+msgid "Next Track"
+msgstr ""
+
+msgid "Previous Track"
+msgstr ""
+
+msgid "Toggle Shuffle"
+msgstr ""
+
+msgid "Current Track"
+msgstr ""
+
+msgid "Debugger Continue"
+msgstr ""
+
+msgid "Toggle Breakpoint"
+msgstr ""
+
+msgid "Debugger Step Over"
+msgstr ""
+
+msgid "Debugger Step Into"
+msgstr ""
+
+msgid "Debugger Step Out"
+msgstr ""
+
+msgid "Toggle Debugger UI"
+msgstr ""
+
+msgid "Toggle Debugger REPL"
+msgstr ""
+
+msgid "Terminate Debugger"
+msgstr ""
+
+msgid "Yank to History"
+msgstr ""
+
+msgid "Paste After"
+msgstr ""
+
+msgid "Paste Before"
+msgstr ""
+
+msgid "GPut After"
+msgstr ""
+
+msgid "GPut Before"
+msgstr ""
+
+msgid "Previous Yank Entry"
+msgstr ""
+
+msgid "Next Yank Entry"
+msgstr ""
+
+msgid "Yank History"
+msgstr ""
+
+msgid "Run Lint"
+msgstr ""
+
+msgid "Next Git Hunk"
+msgstr ""
+
+msgid "Previous Git Hunk"
+msgstr ""
+
+msgid "Stage Git Hunk"
+msgstr ""
+
+msgid "Reset Git Hunk"
+msgstr ""
+
+msgid "Preview Git Hunk"
+msgstr ""
+
+msgid "Git Blame Line"
+msgstr ""
+
+msgid "Git Diff View"
+msgstr ""
+
+msgid "Close Git Diff View"
+msgstr ""
+
+msgid "Git File History"
+msgstr ""
+
+msgid "Git Project History"
+msgstr ""
+
+msgid "Antigravity Toggle"
+msgstr ""
+
+msgid "Antigravity Chat"
+msgstr ""
+
+msgid "Send Selection to Antigravity"
+msgstr ""
+
+msgid "Close Antigravity"
+msgstr ""
+
+msgid "Notification History"
+msgstr ""
+
+msgid "Zen Mode"
+msgstr ""
+
+msgid "Zoom"
+msgstr ""
+
+msgid "Indent Guides"
+msgstr ""
+
+msgid "Word Highlight"
+msgstr ""
+
+msgid "Diagnostics"
+msgstr ""
+
+msgid "Inlay Hints"
+msgstr ""
+
+msgid "Treesitter"
+msgstr ""
+
+msgid "Smooth Scroll"
+msgstr ""
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr ""
+
+msgid "Buffer Diagnostics"
+msgstr ""
+
+msgid "Format Code"
+msgstr ""
+
+msgid "Open URL"
+msgstr ""
+
+msgid "OKLCH Color Picker"
+msgstr ""
+
+msgid "Color Shade"
+msgstr ""
+
+msgid "Symbol Outline"
+msgstr ""
+
+msgid "Mouse: ON"
+msgstr ""
+
+msgid "Mouse: OFF"
+msgstr ""
+
+msgid "Toggle Mouse"
+msgstr ""
+
+msgid "Toggle Comment"
+msgstr ""
+
+msgid "Line Numbers: ON"
+msgstr ""
+
+msgid "Line Numbers: OFF"
+msgstr ""
+
+msgid "Toggle Line Numbers"
+msgstr ""
+
+msgid "Antigravity"
+msgstr ""
+
+msgid "Debugger"
+msgstr ""
+
+msgid "Git"
+msgstr ""
+
+msgid "Lint"
+msgstr ""
+
+msgid "Toggles"
+msgstr ""
+
+msgid "Find Files"
+msgstr ""
+
+msgid "New File"
+msgstr ""
+
+msgid "Live Grep"
+msgstr ""
+
+msgid "Recent Files"
+msgstr ""
+
+msgid "File Explorer"
+msgstr ""
+
+msgid "Configuration"
+msgstr ""
+
+msgid "Reload Config"
+msgstr ""
+
+msgid "Restore Session"
+msgstr ""
+
+msgid "Lazy"
+msgstr ""
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr ""

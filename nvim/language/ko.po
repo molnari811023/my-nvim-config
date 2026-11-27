@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "접기/펼치기"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP 정보 / 접기 미리보기"
+
+msgid "Toggle All Folds"
+msgstr "모두 접기/펼치기"
+
+msgid "Previous Buffer"
+msgstr "이전 버퍼"
+
+msgid "Next Buffer"
+msgstr "다음 버퍼"
+
+msgid "Close Buffer"
+msgstr "버퍼 닫기"
+
+msgid "Remove Empty Lines"
+msgstr "빈 줄 제거"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Quit"
+msgstr "종료"
+
+msgid "Quit Without Saving"
+msgstr "저장하지 않고 종료"
+
+msgid "Dashboard"
+msgstr "대시보드"
+
+msgid "Undo Tree"
+msgstr "실행 취소 트리"
+
+msgid "Reload File"
+msgstr "파일 다시 불러오기"
+
+msgid "Music"
+msgstr "음악"
+
+msgid "Music Play/Pause"
+msgstr "재생/일시정지"
+
+msgid "Next Track"
+msgstr "다음 트랙"
+
+msgid "Previous Track"
+msgstr "이전 트랙"
+
+msgid "Toggle Shuffle"
+msgstr "셔플 전환"
+
+msgid "Current Track"
+msgstr "현재 트랙"
+
+msgid "Debugger Continue"
+msgstr "디버거 계속"
+
+msgid "Toggle Breakpoint"
+msgstr "중단점 전환"
+
+msgid "Debugger Step Over"
+msgstr "스텝 오버"
+
+msgid "Debugger Step Into"
+msgstr "스텝 인투"
+
+msgid "Debugger Step Out"
+msgstr "스텝 아웃"
+
+msgid "Toggle Debugger UI"
+msgstr "디버거 UI 전환"
+
+msgid "Toggle Debugger REPL"
+msgstr "디버거 REPL 전환"
+
+msgid "Terminate Debugger"
+msgstr "디버거 중지"
+
+msgid "Yank to History"
+msgstr "기록에 복사"
+
+msgid "Paste After"
+msgstr "뒤에 붙여넣기"
+
+msgid "Paste Before"
+msgstr "앞에 붙여넣기"
+
+msgid "GPut After"
+msgstr "커서 뒤에 붙여넣기"
+
+msgid "GPut Before"
+msgstr "커서 앞에 붙여넣기"
+
+msgid "Previous Yank Entry"
+msgstr "이전 기록"
+
+msgid "Next Yank Entry"
+msgstr "다음 기록"
+
+msgid "Yank History"
+msgstr "Yank 기록"
+
+msgid "Run Lint"
+msgstr "Lint 실행"
+
+msgid "Next Git Hunk"
+msgstr "다음 Git 변경"
+
+msgid "Previous Git Hunk"
+msgstr "이전 Git 변경"
+
+msgid "Stage Git Hunk"
+msgstr "Git 헝크 스테이지"
+
+msgid "Reset Git Hunk"
+msgstr "Git 헝크 초기화"
+
+msgid "Preview Git Hunk"
+msgstr "Git 헝크 미리보기"
+
+msgid "Git Blame Line"
+msgstr "Git 줄 작성자"
+
+msgid "Git Diff View"
+msgstr "Git Diff 보기"
+
+msgid "Close Git Diff View"
+msgstr "Git Diff 닫기"
+
+msgid "Git File History"
+msgstr "Git 파일 기록"
+
+msgid "Git Project History"
+msgstr "Git 프로젝트 기록"
+
+msgid "Antigravity Toggle"
+msgstr "Antigravity 전환"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity 채팅"
+
+msgid "Send Selection to Antigravity"
+msgstr "선택 영역 Antigravity로 보내기"
+
+msgid "Close Antigravity"
+msgstr "Antigravity 닫기"
+
+msgid "Notification History"
+msgstr "알림 기록"
+
+msgid "Zen Mode"
+msgstr "Zen 모드"
+
+msgid "Zoom"
+msgstr "확대"
+
+msgid "Indent Guides"
+msgstr "들여쓰기 안내선"
+
+msgid "Word Highlight"
+msgstr "단어 강조"
+
+msgid "Diagnostics"
+msgstr "진단"
+
+msgid "Inlay Hints"
+msgstr "인레이 힌트"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "부드러운 스크롤"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "테마 전환 (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "버퍼 진단"
+
+msgid "Format Code"
+msgstr "코드 서식 지정"
+
+msgid "Open URL"
+msgstr "URL 열기"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH 색상 선택기"
+
+msgid "Color Shade"
+msgstr "색상 음영"
+
+msgid "Symbol Outline"
+msgstr "심볼 개요"
+
+msgid "Mouse: ON"
+msgstr "마우스: 켜짐"
+
+msgid "Mouse: OFF"
+msgstr "마우스: 꺼짐"
+
+msgid "Toggle Mouse"
+msgstr "마우스 전환"
+
+msgid "Toggle Comment"
+msgstr "주석 전환"
+
+msgid "Line Numbers: ON"
+msgstr "줄 번호: 켜짐"
+
+msgid "Line Numbers: OFF"
+msgstr "줄 번호: 꺼짐"
+
+msgid "Toggle Line Numbers"
+msgstr "줄 번호 전환"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "디버거"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "토글"
+
+msgid "Find Files"
+msgstr "파일 찾기"
+
+msgid "New File"
+msgstr "새 파일"
+
+msgid "Live Grep"
+msgstr "텍스트 검색"
+
+msgid "Recent Files"
+msgstr "최근 파일"
+
+msgid "File Explorer"
+msgstr "파일 탐색기"
+
+msgid "Configuration"
+msgstr "설정"
+
+msgid "Reload Config"
+msgstr "설정 다시 불러오기"
+
+msgid "Restore Session"
+msgstr "세션 복원"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Antigravity AI 어시스턴트 전환 (agy)"

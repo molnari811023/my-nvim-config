@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Přepnout složení"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP nápověda / Náhled složení"
+
+msgid "Toggle All Folds"
+msgstr "Přepnout vše"
+
+msgid "Previous Buffer"
+msgstr "Předchozí buffer"
+
+msgid "Next Buffer"
+msgstr "Další buffer"
+
+msgid "Close Buffer"
+msgstr "Zavřít buffer"
+
+msgid "Remove Empty Lines"
+msgstr "Odstranit prázdné řádky"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Quit"
+msgstr "Ukončit"
+
+msgid "Quit Without Saving"
+msgstr "Ukončit bez uložení"
+
+msgid "Dashboard"
+msgstr "Nástěnka"
+
+msgid "Undo Tree"
+msgstr "Strom změn"
+
+msgid "Reload File"
+msgstr "Znovu načíst soubor"
+
+msgid "Music"
+msgstr "Hudba"
+
+msgid "Music Play/Pause"
+msgstr "Přehrát/Pozastavit"
+
+msgid "Next Track"
+msgstr "Další skladba"
+
+msgid "Previous Track"
+msgstr "Předchozí skladba"
+
+msgid "Toggle Shuffle"
+msgstr "Náhodně"
+
+msgid "Current Track"
+msgstr "Aktuální skladba"
+
+msgid "Debugger Continue"
+msgstr "Pokračovat v ladění"
+
+msgid "Toggle Breakpoint"
+msgstr "Přepnout breakpoint"
+
+msgid "Debugger Step Over"
+msgstr "Krok přes"
+
+msgid "Debugger Step Into"
+msgstr "Krok dovnitř"
+
+msgid "Debugger Step Out"
+msgstr "Krok ven"
+
+msgid "Toggle Debugger UI"
+msgstr "Rozhraní ladění"
+
+msgid "Toggle Debugger REPL"
+msgstr "REPL ladění"
+
+msgid "Terminate Debugger"
+msgstr "Ukončit ladění"
+
+msgid "Yank to History"
+msgstr "Kopírovat do historie"
+
+msgid "Paste After"
+msgstr "Vložit za"
+
+msgid "Paste Before"
+msgstr "Vložit před"
+
+msgid "GPut After"
+msgstr "Vložit za kurzor"
+
+msgid "GPut Before"
+msgstr "Vložit před kurzor"
+
+msgid "Previous Yank Entry"
+msgstr "Předchozí položka"
+
+msgid "Next Yank Entry"
+msgstr "Další položka"
+
+msgid "Yank History"
+msgstr "Historie Yank"
+
+msgid "Run Lint"
+msgstr "Spustit Lint"
+
+msgid "Next Git Hunk"
+msgstr "Další změna Git"
+
+msgid "Previous Git Hunk"
+msgstr "Předchozí změna Git"
+
+msgid "Stage Git Hunk"
+msgstr "Připravit změnu Git"
+
+msgid "Reset Git Hunk"
+msgstr "Vrátit změnu Git"
+
+msgid "Preview Git Hunk"
+msgstr "Náhled změny Git"
+
+msgid "Git Blame Line"
+msgstr "Autor řádku Git"
+
+msgid "Git Diff View"
+msgstr "Zobrazení Git Diff"
+
+msgid "Close Git Diff View"
+msgstr "Zavřít Git Diff"
+
+msgid "Git File History"
+msgstr "Historie souboru Git"
+
+msgid "Git Project History"
+msgstr "Historie projektu Git"
+
+msgid "Antigravity Toggle"
+msgstr "Přepnout Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity Chat"
+
+msgid "Send Selection to Antigravity"
+msgstr "Odeslat výběr do Antigravity"
+
+msgid "Close Antigravity"
+msgstr "Zavřít Antigravity"
+
+msgid "Notification History"
+msgstr "Historie oznámení"
+
+msgid "Zen Mode"
+msgstr "Zen režim"
+
+msgid "Zoom"
+msgstr "Přiblížení"
+
+msgid "Indent Guides"
+msgstr "Vodítka odsazení"
+
+msgid "Word Highlight"
+msgstr "Zvýraznění slov"
+
+msgid "Diagnostics"
+msgstr "Diagnostika"
+
+msgid "Inlay Hints"
+msgstr "Inline nápovědy"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Plynulé posouvání"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Přepnout motiv (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Diagnostika bufferu"
+
+msgid "Format Code"
+msgstr "Formátovat kód"
+
+msgid "Open URL"
+msgstr "Otevřít URL"
+
+msgid "OKLCH Color Picker"
+msgstr "Výběr barvy OKLCH"
+
+msgid "Color Shade"
+msgstr "Odstín barvy"
+
+msgid "Symbol Outline"
+msgstr "Přehled symbolů"
+
+msgid "Mouse: ON"
+msgstr "Myš: ZAP"
+
+msgid "Mouse: OFF"
+msgstr "Myš: VYP"
+
+msgid "Toggle Mouse"
+msgstr "Přepnout myš"
+
+msgid "Toggle Comment"
+msgstr "Přepnout komentář"
+
+msgid "Line Numbers: ON"
+msgstr "Čísla řádků: ZAP"
+
+msgid "Line Numbers: OFF"
+msgstr "Čísla řádků: VYP"
+
+msgid "Toggle Line Numbers"
+msgstr "Čísla řádků"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Ladění"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Přepínače"
+
+msgid "Find Files"
+msgstr "Najít soubory"
+
+msgid "New File"
+msgstr "Nový soubor"
+
+msgid "Live Grep"
+msgstr "Hledat text"
+
+msgid "Recent Files"
+msgstr "Nedávné soubory"
+
+msgid "File Explorer"
+msgstr "Průzkumník"
+
+msgid "Configuration"
+msgstr "Konfigurace"
+
+msgid "Reload Config"
+msgstr "Znovu načíst config"
+
+msgid "Restore Session"
+msgstr "Obnovit relaci"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Přepnout AI asistenta Antigravity (agy)"

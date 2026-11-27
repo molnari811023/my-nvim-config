@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Basculer le repli"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "Survol LSP / Aperçu du repli"
+
+msgid "Toggle All Folds"
+msgstr "Tout déplier/replier"
+
+msgid "Previous Buffer"
+msgstr "Tampon précédent"
+
+msgid "Next Buffer"
+msgstr "Tampon suivant"
+
+msgid "Close Buffer"
+msgstr "Fermer le tampon"
+
+msgid "Remove Empty Lines"
+msgstr "Supprimer les lignes vides"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Quit"
+msgstr "Quitter"
+
+msgid "Quit Without Saving"
+msgstr "Quitter sans enregistrer"
+
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+msgid "Undo Tree"
+msgstr "Arbre d'annulation"
+
+msgid "Reload File"
+msgstr "Recharger le fichier"
+
+msgid "Music"
+msgstr "Musique"
+
+msgid "Music Play/Pause"
+msgstr "Lecture/Pause"
+
+msgid "Next Track"
+msgstr "Piste suivante"
+
+msgid "Previous Track"
+msgstr "Piste précédente"
+
+msgid "Toggle Shuffle"
+msgstr "Aléatoire"
+
+msgid "Current Track"
+msgstr "Piste actuelle"
+
+msgid "Debugger Continue"
+msgstr "Continuer le débogueur"
+
+msgid "Toggle Breakpoint"
+msgstr "Basculer le point d'arrêt"
+
+msgid "Debugger Step Over"
+msgstr "Pas à pas principal"
+
+msgid "Debugger Step Into"
+msgstr "Pas à pas détaillé"
+
+msgid "Debugger Step Out"
+msgstr "Pas à pas sortant"
+
+msgid "Toggle Debugger UI"
+msgstr "Basculer l'interface débogage"
+
+msgid "Toggle Debugger REPL"
+msgstr "Basculer REPL débogage"
+
+msgid "Terminate Debugger"
+msgstr "Arrêter le débogueur"
+
+msgid "Yank to History"
+msgstr "Copier dans l'historique"
+
+msgid "Paste After"
+msgstr "Coller après"
+
+msgid "Paste Before"
+msgstr "Coller avant"
+
+msgid "GPut After"
+msgstr "Coller après le curseur"
+
+msgid "GPut Before"
+msgstr "Coller avant le curseur"
+
+msgid "Previous Yank Entry"
+msgstr "Entrée précédente"
+
+msgid "Next Yank Entry"
+msgstr "Entrée suivante"
+
+msgid "Yank History"
+msgstr "Historique Yank"
+
+msgid "Run Lint"
+msgstr "Exécuter Lint"
+
+msgid "Next Git Hunk"
+msgstr "Bloc Git suivant"
+
+msgid "Previous Git Hunk"
+msgstr "Bloc Git précédent"
+
+msgid "Stage Git Hunk"
+msgstr "Indexer le bloc Git"
+
+msgid "Reset Git Hunk"
+msgstr "Réinitialiser le bloc Git"
+
+msgid "Preview Git Hunk"
+msgstr "Aperçu du bloc Git"
+
+msgid "Git Blame Line"
+msgstr "Auteur de la ligne Git"
+
+msgid "Git Diff View"
+msgstr "Vue Diff Git"
+
+msgid "Close Git Diff View"
+msgstr "Fermer la vue Diff Git"
+
+msgid "Git File History"
+msgstr "Historique du fichier Git"
+
+msgid "Git Project History"
+msgstr "Historique du projet Git"
+
+msgid "Antigravity Toggle"
+msgstr "Basculer Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Chat Antigravity"
+
+msgid "Send Selection to Antigravity"
+msgstr "Envoyer la sélection à Antigravity"
+
+msgid "Close Antigravity"
+msgstr "Fermer Antigravity"
+
+msgid "Notification History"
+msgstr "Historique des notifications"
+
+msgid "Zen Mode"
+msgstr "Mode Zen"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Indent Guides"
+msgstr "Guides d'indentation"
+
+msgid "Word Highlight"
+msgstr "Surlignage des mots"
+
+msgid "Diagnostics"
+msgstr "Diagnostics"
+
+msgid "Inlay Hints"
+msgstr "Indices en ligne"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Défilement fluide"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Changer de thème (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Diagnostics du tampon"
+
+msgid "Format Code"
+msgstr "Formater le code"
+
+msgid "Open URL"
+msgstr "Ouvrir l'URL"
+
+msgid "OKLCH Color Picker"
+msgstr "Sélecteur OKLCH"
+
+msgid "Color Shade"
+msgstr "Nuance de couleur"
+
+msgid "Symbol Outline"
+msgstr "Plan des symboles"
+
+msgid "Mouse: ON"
+msgstr "Souris : ON"
+
+msgid "Mouse: OFF"
+msgstr "Souris : OFF"
+
+msgid "Toggle Mouse"
+msgstr "Basculer la souris"
+
+msgid "Toggle Comment"
+msgstr "Basculer le commentaire"
+
+msgid "Line Numbers: ON"
+msgstr "Numéros de ligne : ON"
+
+msgid "Line Numbers: OFF"
+msgstr "Numéros de ligne : OFF"
+
+msgid "Toggle Line Numbers"
+msgstr "Numéros de ligne"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Débogueur"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Interrupteurs"
+
+msgid "Find Files"
+msgstr "Rechercher des fichiers"
+
+msgid "New File"
+msgstr "Nouveau fichier"
+
+msgid "Live Grep"
+msgstr "Recherche de texte"
+
+msgid "Recent Files"
+msgstr "Fichiers récents"
+
+msgid "File Explorer"
+msgstr "Explorateur"
+
+msgid "Configuration"
+msgstr "Configuration"
+
+msgid "Reload Config"
+msgstr "Recharger la config"
+
+msgid "Restore Session"
+msgstr "Restaurer la session"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Basculer l'assistant IA Antigravity (agy)"

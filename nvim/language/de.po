@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Codeblock ein-/ausklappen"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP-Info / Faltenvorschau"
+
+msgid "Toggle All Folds"
+msgstr "Alle Blöcke auf-/zuklappen"
+
+msgid "Previous Buffer"
+msgstr "Vorheriger Puffer"
+
+msgid "Next Buffer"
+msgstr "Nächster Puffer"
+
+msgid "Close Buffer"
+msgstr "Puffer schließen"
+
+msgid "Remove Empty Lines"
+msgstr "Leerzeilen entfernen"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Quit"
+msgstr "Beenden"
+
+msgid "Quit Without Saving"
+msgstr "Ohne Speichern beenden"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Undo Tree"
+msgstr "Rückgängig-Baum"
+
+msgid "Reload File"
+msgstr "Datei neu laden"
+
+msgid "Music"
+msgstr "Musik"
+
+msgid "Music Play/Pause"
+msgstr "Wiedergabe/Pause"
+
+msgid "Next Track"
+msgstr "Nächster Titel"
+
+msgid "Previous Track"
+msgstr "Vorheriger Titel"
+
+msgid "Toggle Shuffle"
+msgstr "Zufallswiedergabe"
+
+msgid "Current Track"
+msgstr "Aktueller Titel"
+
+msgid "Debugger Continue"
+msgstr "Debugger fortsetzen"
+
+msgid "Toggle Breakpoint"
+msgstr "Haltepunkt umschalten"
+
+msgid "Debugger Step Over"
+msgstr "Schritt über (Step Over)"
+
+msgid "Debugger Step Into"
+msgstr "Schritt hinein (Step Into)"
+
+msgid "Debugger Step Out"
+msgstr "Schritt heraus (Step Out)"
+
+msgid "Toggle Debugger UI"
+msgstr "Debugger-UI umschalten"
+
+msgid "Toggle Debugger REPL"
+msgstr "Debugger-REPL umschalten"
+
+msgid "Terminate Debugger"
+msgstr "Debugger beenden"
+
+msgid "Yank to History"
+msgstr "In Yank-Verlauf kopieren"
+
+msgid "Paste After"
+msgstr "Danach einfügen"
+
+msgid "Paste Before"
+msgstr "Davor einfügen"
+
+msgid "GPut After"
+msgstr "Nach Cursor einfügen"
+
+msgid "GPut Before"
+msgstr "Vor Cursor einfügen"
+
+msgid "Previous Yank Entry"
+msgstr "Vorheriger Yank-Eintrag"
+
+msgid "Next Yank Entry"
+msgstr "Nächster Yank-Eintrag"
+
+msgid "Yank History"
+msgstr "Yank-Verlauf"
+
+msgid "Run Lint"
+msgstr "Lint ausführen"
+
+msgid "Next Git Hunk"
+msgstr "Nächster Git-Hunk"
+
+msgid "Previous Git Hunk"
+msgstr "Vorheriger Git-Hunk"
+
+msgid "Stage Git Hunk"
+msgstr "Git-Hunk vormerken"
+
+msgid "Reset Git Hunk"
+msgstr "Git-Hunk zurücksetzen"
+
+msgid "Preview Git Hunk"
+msgstr "Git-Hunk-Vorschau"
+
+msgid "Git Blame Line"
+msgstr "Git-Zeilen-Blame"
+
+msgid "Git Diff View"
+msgstr "Git-Diff-Ansicht"
+
+msgid "Close Git Diff View"
+msgstr "Git-Diff-Ansicht schließen"
+
+msgid "Git File History"
+msgstr "Git-Dateiverlauf"
+
+msgid "Git Project History"
+msgstr "Git-Projektverlauf"
+
+msgid "Antigravity Toggle"
+msgstr "Antigravity umschalten"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity-Chat"
+
+msgid "Send Selection to Antigravity"
+msgstr "Auswahl an Antigravity senden"
+
+msgid "Close Antigravity"
+msgstr "Antigravity schließen"
+
+msgid "Notification History"
+msgstr "Benachrichtigungsverlauf"
+
+msgid "Zen Mode"
+msgstr "Zen-Modus"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Indent Guides"
+msgstr "Einrückungslinien"
+
+msgid "Word Highlight"
+msgstr "Worthervorhebung"
+
+msgid "Diagnostics"
+msgstr "Diagnose"
+
+msgid "Inlay Hints"
+msgstr "Inlay-Hinweise"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Weiches Scrollen"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Theme wechseln (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Puffer-Diagnose"
+
+msgid "Format Code"
+msgstr "Code formatieren"
+
+msgid "Open URL"
+msgstr "URL öffnen"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH-Farbwähler"
+
+msgid "Color Shade"
+msgstr "Farbschattierung"
+
+msgid "Symbol Outline"
+msgstr "Symbolübersicht"
+
+msgid "Mouse: ON"
+msgstr "Maus: EIN"
+
+msgid "Mouse: OFF"
+msgstr "Maus: AUS"
+
+msgid "Toggle Mouse"
+msgstr "Maus umschalten"
+
+msgid "Toggle Comment"
+msgstr "Kommentar umschalten"
+
+msgid "Line Numbers: ON"
+msgstr "Zeilennummern: EIN"
+
+msgid "Line Numbers: OFF"
+msgstr "Zeilennummern: AUS"
+
+msgid "Toggle Line Numbers"
+msgstr "Zeilennummern umschalten"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Debugger"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Schalter"
+
+msgid "Find Files"
+msgstr "Dateien suchen"
+
+msgid "New File"
+msgstr "Neue Datei"
+
+msgid "Live Grep"
+msgstr "Textsuche (Grep)"
+
+msgid "Recent Files"
+msgstr "Zuletzt verwendet"
+
+msgid "File Explorer"
+msgstr "Dateiexplorer"
+
+msgid "Configuration"
+msgstr "Konfiguration"
+
+msgid "Reload Config"
+msgstr "Konfig neu laden"
+
+msgid "Restore Session"
+msgstr "Sitzung wiederherstellen"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Antigravity KI-Assistent umschalten (agy)"

@@ -1,0 +1,269 @@
+msgid ""
+msgstr ""
+"Language: hr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Toggle Fold"
+msgstr "Preklopi blok"
+
+msgid "LSP Hover / Fold Peek"
+msgstr "LSP info / Pregled bloka"
+
+msgid "Toggle All Folds"
+msgstr "Preklopi sve blokove"
+
+msgid "Previous Buffer"
+msgstr "Prethodni spremnik"
+
+msgid "Next Buffer"
+msgstr "Sljedeći spremnik"
+
+msgid "Close Buffer"
+msgstr "Zatvori spremnik"
+
+msgid "Remove Empty Lines"
+msgstr "Ukloni prazne retke"
+
+msgid "Save"
+msgstr "Spremi"
+
+msgid "Quit"
+msgstr "Izlaz"
+
+msgid "Quit Without Saving"
+msgstr "Izlaz bez spremanja"
+
+msgid "Dashboard"
+msgstr "Nadzorna ploča"
+
+msgid "Undo Tree"
+msgstr "Stablo poništavanja"
+
+msgid "Reload File"
+msgstr "Ponovno učitaj datoteku"
+
+msgid "Music"
+msgstr "Glazba"
+
+msgid "Music Play/Pause"
+msgstr "Reproduciraj/Pauziraj"
+
+msgid "Next Track"
+msgstr "Sljedeća pjesma"
+
+msgid "Previous Track"
+msgstr "Prethodna pjesma"
+
+msgid "Toggle Shuffle"
+msgstr "Nasumično"
+
+msgid "Current Track"
+msgstr "Trenutna pjesma"
+
+msgid "Debugger Continue"
+msgstr "Nastavi ispravljanje"
+
+msgid "Toggle Breakpoint"
+msgstr "Preklopi točku prekida"
+
+msgid "Debugger Step Over"
+msgstr "Korak preko"
+
+msgid "Debugger Step Into"
+msgstr "Korak unutra"
+
+msgid "Debugger Step Out"
+msgstr "Korak van"
+
+msgid "Toggle Debugger UI"
+msgstr "Preklopi sučelje ispravljača"
+
+msgid "Toggle Debugger REPL"
+msgstr "Preklopi REPL"
+
+msgid "Terminate Debugger"
+msgstr "Zaustavi ispravljanje"
+
+msgid "Yank to History"
+msgstr "Kopiraj u povijest"
+
+msgid "Paste After"
+msgstr "Zalijepi poslije"
+
+msgid "Paste Before"
+msgstr "Zalijepi prije"
+
+msgid "GPut After"
+msgstr "Zalijepi iza pokazivača"
+
+msgid "GPut Before"
+msgstr "Zalijepi ispred pokazivača"
+
+msgid "Previous Yank Entry"
+msgstr "Prethodni unos"
+
+msgid "Next Yank Entry"
+msgstr "Sljedeći unos"
+
+msgid "Yank History"
+msgstr "Yank povijest"
+
+msgid "Run Lint"
+msgstr "Pokreni Lint"
+
+msgid "Next Git Hunk"
+msgstr "Sljedeća Git promjena"
+
+msgid "Previous Git Hunk"
+msgstr "Prethodna Git promjena"
+
+msgid "Stage Git Hunk"
+msgstr "Pripremi Git hunk"
+
+msgid "Reset Git Hunk"
+msgstr "Vrati Git hunk"
+
+msgid "Preview Git Hunk"
+msgstr "Pregled Git hunka"
+
+msgid "Git Blame Line"
+msgstr "Autor Git retka"
+
+msgid "Git Diff View"
+msgstr "Git Diff prikaz"
+
+msgid "Close Git Diff View"
+msgstr "Zatvori Git Diff"
+
+msgid "Git File History"
+msgstr "Git povijest datoteke"
+
+msgid "Git Project History"
+msgstr "Git povijest projekta"
+
+msgid "Antigravity Toggle"
+msgstr "Preklopi Antigravity"
+
+msgid "Antigravity Chat"
+msgstr "Antigravity razgovor"
+
+msgid "Send Selection to Antigravity"
+msgstr "Pošalji odabir Antigravityju"
+
+msgid "Close Antigravity"
+msgstr "Zatvori Antigravity"
+
+msgid "Notification History"
+msgstr "Povijest obavijesti"
+
+msgid "Zen Mode"
+msgstr "Zen način"
+
+msgid "Zoom"
+msgstr "Zumiranje"
+
+msgid "Indent Guides"
+msgstr "Vodilice uvlake"
+
+msgid "Word Highlight"
+msgstr "Isticanje riječi"
+
+msgid "Diagnostics"
+msgstr "Dijagnostika"
+
+msgid "Inlay Hints"
+msgstr "Umetnuti savjeti"
+
+msgid "Treesitter"
+msgstr "Treesitter"
+
+msgid "Smooth Scroll"
+msgstr "Glatko pomicanje"
+
+msgid "Toggle Theme (Breeze Dark/Light)"
+msgstr "Promijeni temu (Breeze Dark/Light)"
+
+msgid "Buffer Diagnostics"
+msgstr "Dijagnostika spremnika"
+
+msgid "Format Code"
+msgstr "Formatiraj kod"
+
+msgid "Open URL"
+msgstr "Otvori URL"
+
+msgid "OKLCH Color Picker"
+msgstr "OKLCH birač boja"
+
+msgid "Color Shade"
+msgstr "Nijansa boje"
+
+msgid "Symbol Outline"
+msgstr "Pregled simbola"
+
+msgid "Mouse: ON"
+msgstr "Miš: UKLJ"
+
+msgid "Mouse: OFF"
+msgstr "Miš: ISKLJ"
+
+msgid "Toggle Mouse"
+msgstr "Preklopi miš"
+
+msgid "Toggle Comment"
+msgstr "Preklopi komentar"
+
+msgid "Line Numbers: ON"
+msgstr "Brojevi redaka: UKLJ"
+
+msgid "Line Numbers: OFF"
+msgstr "Brojevi redaka: ISKLJ"
+
+msgid "Toggle Line Numbers"
+msgstr "Brojevi redaka"
+
+msgid "Antigravity"
+msgstr "Antigravity"
+
+msgid "Debugger"
+msgstr "Ispravljač"
+
+msgid "Git"
+msgstr "Git"
+
+msgid "Lint"
+msgstr "Lint"
+
+msgid "Toggles"
+msgstr "Prekidači"
+
+msgid "Find Files"
+msgstr "Pronađi datoteke"
+
+msgid "New File"
+msgstr "Nova datoteka"
+
+msgid "Live Grep"
+msgstr "Traži tekst"
+
+msgid "Recent Files"
+msgstr "Nedavne datoteke"
+
+msgid "File Explorer"
+msgstr "Preglednik datoteka"
+
+msgid "Configuration"
+msgstr "Konfiguracija"
+
+msgid "Reload Config"
+msgstr "Ponovno učitaj config"
+
+msgid "Restore Session"
+msgstr "Vrati sesiju"
+
+msgid "Lazy"
+msgstr "Lazy"
+
+msgid "Toggle Antigravity AI Assistant (agy)"
+msgstr "Preklopi Antigravity AI pomoćnika (agy)"
