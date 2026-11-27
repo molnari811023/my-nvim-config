@@ -2,6 +2,8 @@
 
 Complete, reproducible Neovim configuration and Arch Linux development environment setup with **22-language UI localization**.
 
+![Neovim Dashboard](screenshots/dashboard.png)
+
 ## Features
 
 - **Multi-language UI (22 languages)**: Pure-Lua GNU gettext (`.mo`) localization engine (`lua/config/translate.lua`, exposing `get_tr()`) that automatically detects your system locale (`LC_ALL`, `LC_MESSAGES`, `LANG`, `LANGUAGE`) for keymaps, `which-key` groups, Snacks Dashboard actions, and custom commands.
