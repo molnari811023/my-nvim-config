@@ -16,7 +16,9 @@ Complete, reproducible Neovim configuration and Arch Linux development environme
 
 ## Localization (22 Languages)
 
-All custom menus, `which-key` groups, keymap descriptions, Snacks Dashboard items, and notifications are localized via `lua/config/translate.lua` (`_G.get_tr`) using compiled GNU gettext `.mo` catalogs in `nvim/language/`:
+All custom menus, `which-key` groups, keymap descriptions, Snacks Dashboard items, and notifications are localized via `lua/config/translate.lua` (`_G.get_tr`) using compiled GNU gettext `.mo` catalogs in `nvim/language/`.
+
+The `get_tr()` pure-Lua GNU `.mo` localization engine was ported from [conky-nextgen](https://github.com/molnari811023/conky-nextgen).
 
 - **Supported languages (`22`)**: `en`, `hu`, `de`, `fr`, `es`, `it`, `nl`, `pl`, `pt`, `ru`, `uk`, `cs`, `ro`, `sv`, `da`, `fi`, `hr`, `tr`, `ar`, `ja`, `ko`, `zh_CN`.
 - **Automatic detection**: Reads `LC_ALL`, `LC_MESSAGES`, `LANG`, and `LANGUAGE` at startup, falling back to `en.mo` / English `msgid` strings if a locale is unavailable.
