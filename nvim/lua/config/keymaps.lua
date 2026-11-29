@@ -162,7 +162,9 @@ map("n", "<leader>td", function() Snacks.toggle.diagnostics() end, { desc = "�
 map("n", "<leader>th", function() Snacks.toggle.inlay_hints() end, { desc = "󰌵 " .. tr("Inlay Hints") })
 map("n", "<leader>tt", function() Snacks.toggle.treesitter() end, { desc = " " .. tr("Treesitter") })
 map("n", "<leader>ts", function() Snacks.toggle.scroll() end, { desc = "󰑤 " .. tr("Smooth Scroll") })
-map("n", "<leader>tc", function() require("breeze").toggle() end, { desc = "󰔎 " .. tr("Toggle Theme (Breeze Dark/Light)") })
+if vim.uv.getuid() ~= 0 then
+  map("n", "<leader>tc", function() require("breeze").toggle() end, { desc = "󰔎 " .. tr("Toggle Theme (Breeze Dark/Light)") })
+end
 
 -- Trouble (diagnostics)
 map("n", "<leader>xx", ":Trouble diagnostics toggle<CR>", { desc = "󰒙 " .. tr("Diagnostics") })

@@ -1,0 +1,5 @@
+export PATH="/root/.local/bin:/root/.local/share/gem/ruby/3.4.0/bin:$PATH"
+export PERL5LIB="/root/.local/share/perl5/lib/perl5${PERL5LIB:+:$PERL5LIB}"
+export PERL_LOCAL_LIB_ROOT="/root/.local/share/perl5${PERL_LOCAL_LIB_ROOT:+:$PERL_LOCAL_LIB_ROOT}"
+export PERL_MB_OPT="--install_base \"/root/.local/share/perl5\""
+export PERL_MM_OPT="INSTALL_BASE=/root/.local/share/perl5"

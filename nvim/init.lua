@@ -21,6 +21,7 @@ vim.g.perl_host_prog = "/usr/bin/perl"
 require("config.translate")
 require("config.fix_deprecated")
 require("config.lazy")
+require("config.fix_snacks_image")
 require("config.options")
 require("config.keymaps")
 require("config.colors").setup()
